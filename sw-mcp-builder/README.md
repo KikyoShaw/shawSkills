@@ -27,7 +27,7 @@
 | 设计工具 | 服务 API、数据模型与鉴权约定；[通用实践](reference/mcp_best_practices.md) |
 | TypeScript | 对应 Node 环境、项目依赖与锁文件；[v2 指南](reference/node_mcp_server_v2.md) 或 [v1 指南](reference/node_mcp_server.md) |
 | Python | 对应 Python 环境、MCP SDK 及所需依赖；[Python 指南](reference/python_mcp_server.md) |
-| 模型评测 | 可用服务、模型 API 凭据及 scripts/requirements.txt 中的依赖；[评测指南](reference/evaluation.md) |
+| 模型评测 | Python 3.10+、可用服务、模型 API 凭据及 scripts/requirements.txt 中的依赖；[评测指南](reference/evaluation.md) |
 
 现有工程沿用 SDK 版本；新工程结合实际可用版本选择，不混用 v1、v2 导入和注册方式。文档示例不代表已在本机运行通过。
 

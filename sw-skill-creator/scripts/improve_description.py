@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 变更说明：基于 skill-creator 原稿中文化，保留接口与行为。
+# 已调整提示文本及 UTF-8 读写。
 """根据评测结果改进技能描述。
 
 接收 run_eval.py 的评测结果，通过子进程调用 `claude -p` 生成改进后的描述。

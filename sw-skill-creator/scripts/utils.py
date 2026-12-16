@@ -1,5 +1,5 @@
 """skill-creator 脚本的共享工具。"""
-# 变更说明：基于 skill-creator 原稿中文化，保留接口与行为。
+# 已调整提示文本及 UTF-8 读写。
 
 from pathlib import Path
 

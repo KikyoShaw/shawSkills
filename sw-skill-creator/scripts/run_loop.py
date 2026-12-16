@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 变更说明：基于 skill-creator 原稿中文化，保留接口与行为。
+# 已调整提示文本及 UTF-8 读写。
 """循环执行评测和描述改进，直到全部通过或达到迭代次数上限。
 
 循环调用 run_eval.py 和 improve_description.py，记录历史，

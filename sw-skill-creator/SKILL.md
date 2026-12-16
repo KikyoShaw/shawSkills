@@ -20,7 +20,7 @@ license: Apache-2.0
 以下是调用示例，不表示已经运行：
 
 ```text
-/sw-skill-creator 把刚才确认的周报整理流程做成中文技能，只编写文件，不运行评测。
+/sw-skill-creator 把刚才确认的周报整理流程做成Skills，只编写文件，不运行评测。
 /sw-skill-creator 改进已有技能，减少重复指令，保留全部能力和输出约定。
 /sw-skill-creator 根据已提供的测试结果和反馈修改技能，先说明问题与处理方向。
 /sw-skill-creator 优化这个技能的触发描述，先准备应触发和不应触发的请求。

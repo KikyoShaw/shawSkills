@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 基于 skill-creator 原稿中文化，保留接口与行为。
+# 已调整界面文本及 UTF-8 读写。
 """根据 run_loop.py 的输出生成 HTML 报告。
 
 读取 run_loop.py 输出的 JSON，生成可视化 HTML 报告，
