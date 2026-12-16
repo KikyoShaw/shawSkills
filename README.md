@@ -1,6 +1,6 @@
 # Shaw Skills
 
-AI 技能库，用于前端视觉设计及 Skill 的创建与改进。
+AI 技能库，用于前端视觉设计、文档协作及 Skill 的创建与改进。
 
 ## 技能
 
@@ -8,6 +8,7 @@ AI 技能库，用于前端视觉设计及 Skill 的创建与改进。
 |---|---|---|
 | [sw-frontend-design](sw-frontend-design/SKILL.md) | 设计页面的配色、字体、布局、动效和文案，支持新建页面、原型及已有界面调整 | 根据产品主题设计，尊重已有品牌、设计稿和组件 |
 | [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、精简和改进 Skill，支持效果对比、人工评审、盲评、触发优化与打包 | 工具依赖与运行限制见 [使用说明](sw-skill-creator/README.md) |
+| [sw-doc-coauthoring](sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
 
 ## 安装与使用
 
@@ -16,13 +17,13 @@ AI 技能库，用于前端视觉设计及 Skill 的创建与改进。
 ```text
 /sw-frontend-design 为陶艺工作室设计体验课预约页，先给配色、字体和布局方案。
 /sw-skill-creator 把已确认的工作流程整理成中文技能，只编写文件，不运行评测。
+/sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
 
-## 维护与来源
+## 维护与参考
 
 - [Skills 编写指南](Skills编写指南.md)：新增或维护技能时参考，并同步更新本页索引。
-- 各技能的执行规则以其 `SKILL.md` 为准，`skills/` 保存用户提供的上游资料。
-- `sw-frontend-design` 基于 `frontend-design` 中文整理；当前材料未附原稿引用的许可文件，对外分发前需补齐并遵循许可。
-- `sw-skill-creator` 基于 `skill-creator` 中文化，保留 [Apache 2.0 许可](sw-skill-creator/LICENSE.txt) 与原版权声明。
+- 各技能的具体用法与执行规则见对应的 `SKILL.md`。
+- 参考项目：[Anthropic Skills](https://github.com/anthropics/skills)。借鉴其技能设计与工作流程，结合实际使用场景持续整理与完善。
