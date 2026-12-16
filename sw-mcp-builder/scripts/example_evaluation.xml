@@ -1,0 +1,29 @@
+<!--
+变更说明：文档整理，保留示例接口；实际 SDK 行为以目标依赖版本和官方文档为准。
+保留 evaluation/qa_pair/question/answer 标签、原问题语义及全部 answer 原值。
+这是上游的 5 道数学题格式样例，不是已核实的真实服务题库；部分题意或答案可能需另行核实。
+正式评测须通过真实服务只读探索与答案复核，准备 10 道复杂、独立、稳定且可直接比较字符串的问题。
+本次仅整理文档，不执行样例、不调用模型或 MCP 业务工具。
+-->
+<evaluation>
+   <qa_pair>
+      <question>将 10,000 美元以 5% 的年利率投资 3 年，按月复利计息。最终金额是多少美元？结果四舍五入到小数点后两位。</question>
+      <answer>11614.72</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>一个抛射物以 50 米/秒的初速度、45 度的角度发射。假设 g=9.8 米/秒²，计算发射 2 秒后，它从发射点起已行进的总距离，单位为米。结果四舍五入到小数点后两位。</question>
+      <answer>87.25</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>一个球体的体积为 500 立方米。计算其表面积，单位为平方米。结果四舍五入到小数点后两位。</question>
+      <answer>304.65</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>计算数据集 [12, 15, 18, 22, 25, 30, 35] 的总体标准差。结果四舍五入到小数点后两位。</question>
+      <answer>7.61</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>一种溶液的氢离子浓度为 3.5 × 10^-5 M。计算其 pH 值，结果四舍五入到小数点后两位。</question>
+      <answer>4.46</answer>
+   </qa_pair>
+</evaluation>

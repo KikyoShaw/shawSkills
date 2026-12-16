@@ -1,6 +1,6 @@
 # Shaw Skills
 
-AI 技能库，用于前端视觉设计、文档协作及 Skill 的创建与改进。
+面向前端视觉设计、文档协作、MCP 开发与工作流复用的 Skills 集合。
 
 ## 技能
 
@@ -9,20 +9,21 @@ AI 技能库，用于前端视觉设计、文档协作及 Skill 的创建与改�
 | [sw-frontend-design](sw-frontend-design/SKILL.md) | 设计页面的配色、字体、布局、动效和文案，支持新建页面、原型及已有界面调整 | 根据产品主题设计，尊重已有品牌、设计稿和组件 |
 | [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、精简和改进 Skill，支持效果对比、人工评审、盲评、触发优化与打包 | 工具依赖与运行限制见 [使用说明](sw-skill-creator/README.md) |
 | [sw-doc-coauthoring](sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
+| [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
 
 ## 安装与使用
 
 将需要的**整个技能目录**复制到 Claude Code 用户级目录 `~/.claude/skills/`；Windows 通常为 `%USERPROFILE%\.claude\skills\`。未识别时重新打开会话或刷新技能列表。
 
 ```text
-/sw-frontend-design 为陶艺工作室设计体验课预约页，先给配色、字体和布局方案。
-/sw-skill-creator 把已确认的工作流程整理成中文技能，只编写文件，不运行评测。
+/sw-frontend-design 开发一个UI样式，先给配色、字体和布局方案。
+/sw-skill-creator 把已确认的工作流程整理成skills，只编写文件，不运行评测。
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
 
-## 维护与参考
+## 维护
 
 - [Skills 编写指南](Skills编写指南.md)：新增或维护技能时参考，并同步更新本页索引。
 - 各技能的具体用法与执行规则见对应的 `SKILL.md`。
