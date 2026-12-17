@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向前端设计与交互原型、算法艺术、静态视觉作品、配色与字体主题、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -12,6 +12,7 @@
 | [sw-algorithmic-art](design-skills/sw-algorithmic-art/SKILL.md) | 用 p5.js 创作算法艺术，支持种子导航、参数探索及 PNG 下载 | 从创作理念推导原创算法，交付理念与单个 HTML；模板为待填算法的骨架 |
 | [sw-canvas-design](design-skills/sw-canvas-design/SKILL.md) | 设计海报、封面与静态艺术作品，支持单页及多页 PDF／PNG | 从设计理念组织构图、配色与排版，附字体资源，尊重文案、品牌和输出要求 |
 | [sw-theme-factory](design-skills/sw-theme-factory/SKILL.md) | 为演示、文档、报告和 HTML 统一配色与字体，支持预设及自定义主题 | 附 10 套主题定义与展示 PDF，按颜色和文字角色应用，保留内容与语义 |
+| [sw-slack-gif-creator](design-skills/sw-slack-gif-creator/SKILL.md) | 制作面向 Slack 的 Emoji 与消息动画 GIF，支持素材处理、逐帧绘制及体积优化 | 附 GIF 构建、绘制、缓动与检查工具，区分包内检查和实际平台接收结果 |
 
 ### 开发与测试 · development-skills
 
@@ -56,6 +57,7 @@
 /sw-algorithmic-art 创作有潮汐与沉积感的生成艺术，种子 42，只交付理念与 HTML 源码。
 /sw-canvas-design 为“夜间植物观察”设计展览海报，保留给定文案，交付理念与单页 PDF。
 /sw-theme-factory 为年度报告比较三套主题，先给配色和字体建议，不修改文件。
+/sw-slack-gif-creator 制作一个循环弹跳的 Slack Emoji GIF，128×128，只编写生成源码，先不运行。
 /sw-skill-creator 把已确认的工作流程整理成skills，只编写文件，不运行评测。
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
