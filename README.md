@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向前端视觉设计、文档协作、MCP 开发与工作流复用的 Skills 集合。
+面向前端视觉设计、网页交互检查、文档协作、MCP 开发与工作流复用的 Skills 集合。
 
 ## 技能
 
@@ -10,6 +10,7 @@
 | [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、精简和改进 Skill，支持效果对比、人工评审、盲评、触发优化与打包 | 工具依赖与运行限制见 [使用说明](sw-skill-creator/README.md) |
 | [sw-doc-coauthoring](sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
 | [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
+| [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
 
 ## 安装与使用
 
