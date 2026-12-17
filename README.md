@@ -16,6 +16,7 @@
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
 | [sw-discernment-nudge](sw-discernment-nudge/SKILL.md) | 为可能用于行动的答案追加具体复核追问，帮助检查事实、推理和缺失背景 | 每次会话最多一次，用户已要求核实、审查或简短答复时跳过 |
 | [sw-docx](sw-docx/SKILL.md) | 创建、读取和编辑 Word 文档与模板，处理排版、图片、修订和批注 | 保留 OOXML 工具与 schema，区分结构校验和逐页视觉检查 |
+| [sw-pdf](sw-pdf/SKILL.md) | 读取、提取、创建和处理 PDF，支持表格、OCR、表单和页面转换 | 保留表单坐标、边界框和脚本工具契约，执行需具备相应依赖与授权 |
 
 ## 安装与使用
 
@@ -32,6 +33,7 @@
 /sw-web-artifacts-builder 为资料浏览原型编写搜索、筛选和详情弹窗，只生成源码，先不构建。
 /sw-discernment-nudge 根据现有信息建议一份季度计划，适用时在结尾补充具体复核追问。
 /sw-docx 修改提供的 Word 合同条款，保留格式并记录修订，另存文件，不覆盖原稿。
+/sw-pdf 从这个 PDF 提取正文和表格，先说明扫描件或文本型处理方式。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
