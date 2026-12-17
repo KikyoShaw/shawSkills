@@ -1,8 +1,22 @@
 # Shaw Skills
 
-面向前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
+
+### Figma · figma-skills
+
+| 技能 | 作用 | 说明 |
+|---|---|---|
+| [sw-figma-use](figma-skills/sw-figma-use/SKILL.md) | 读取与编辑 Figma 文件，处理节点、变量、样式、组件和布局 | 通用基础，统一工具、会话、资源与恢复约定 |
+| [sw-figma-create-new-file](figma-skills/sw-figma-create-new-file/SKILL.md) | 根据实际归属、项目与编辑器能力创建文件 | 轻量文件创建；后续编辑按需组合基础技能 |
+| [sw-figma-implement-design](figma-skills/sw-figma-implement-design/SKILL.md) | 将设计实现到本次目标工程，复用实际技术栈与组件 | 依赖 sw-figma-use，不预设业务、框架或源码目录 |
+| [sw-figma-generate-design](figma-skills/sw-figma-generate-design/SKILL.md) | 根据描述或代码创建、更新 Figma 页面 | 依赖 sw-figma-use，没有现成组件库也可创作 |
+| [sw-figma-generate-library](figma-skills/sw-figma-generate-library/SKILL.md) | 建立变量、主题、样式、组件、变体及使用文档 | 依赖 sw-figma-use，按实际范围分步建设与续接 |
+| [sw-figma-code-connect-components](figma-skills/sw-figma-code-connect-components/SKILL.md) | 建立设计组件和已有代码实现的对应关系 | 依赖 sw-figma-use，映射不等于自动同步代码 |
+| [sw-figma-create-design-system-rules](figma-skills/sw-figma-create-design-system-rules/SKILL.md) | 从本次目标工程提炼设计转代码规则 | 支持纯本地分析，按需增量维护既有规则文件 |
+
+安装组合、资源与适用范围见 [Figma 技能组说明](figma-skills/README.md)。
 
 ### 视觉设计 · design-skills
 
@@ -50,9 +64,18 @@
 
 从分类目录中选择需要的**整个 Skill 目录**，例如 `document-skills/sw-docx/`，保留其中的全部资源。分类目录用于仓库组织，不改变 Skill 名称或调用命令。
 
+Figma 专项按 [技能组依赖表](figma-skills/README.md) 同时复制必需的基础目录，保持它们为同级目录。
+
 将所选 Skill 目录复制到 Claude Code 用户级目录 `~/.claude/skills/`；Windows 通常为 `%USERPROFILE%\.claude\skills\`。未识别时重新打开会话或刷新技能列表。
 
 ```text
+/sw-figma-use 分析这个文件的页面、组件和变量，先保持只读。
+/sw-figma-create-new-file 创建一个名为“产品概念”的设计文件。
+/sw-figma-implement-design 在我提供的工程实现这个设计节点，沿用实际技术栈。
+/sw-figma-generate-design 根据描述创建旅行规划首页，没有现成组件库。
+/sw-figma-generate-library 创建本次约定的颜色、文字样式和按钮组件。
+/sw-figma-code-connect-components 将这些设计组件关联到已确定的源码组件，先列对应关系。
+/sw-figma-create-design-system-rules 分析这个工程的设计转代码约定，先给规则建议。
 /sw-frontend-design 开发一个UI样式，先给配色、字体和布局方案。
 /sw-algorithmic-art 创作有潮汐与沉积感的生成艺术，种子 42，只交付理念与 HTML 源码。
 /sw-canvas-design 为“夜间植物观察”设计展览海报，保留给定文案，交付理念与单页 PDF。
