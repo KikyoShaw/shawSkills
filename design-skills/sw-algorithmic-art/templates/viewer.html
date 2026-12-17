@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<!--
+    算法艺术查看器模板。
+    维护说明：已补齐通用控件、默认颜色隔离和依赖缺失提示。
+    这是待填算法的创作模板，不是已完成的艺术作品。
+
+    默认保留：侧栏与画布、种子导航、参数与颜色控件、重新生成/重置/下载。
+    按作品替换：标题、简介、参数与对应控件、初始化和绘制算法。
+    算法和样式内联，p5.js 与字体仍依赖外部网络；离线交付见 README。
+-->
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>算法艺术创作模板</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Anthropic Brand Colors */
+        :root {
+            --anthropic-dark: #141413;
+            --anthropic-light: #faf9f5;
+            --anthropic-mid-gray: #b0aea5;
+            --anthropic-light-gray: #e8e6dc;
+            --anthropic-orange: #d97757;
+            --anthropic-blue: #6a9bcc;
+            --anthropic-green: #788c5d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--anthropic-light) 0%, #f5f3ee 100%);
+            min-height: 100vh;
+            color: var(--anthropic-dark);
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            border: 0;
+            min-width: 0;
+            width: 320px;
+            flex-shrink: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(20, 20, 19, 0.1);
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+
+        .sidebar h1 {
+            font-family: 'Lora', serif;
+            font-size: 24px;
+            font-weight: 500;
+            color: var(--anthropic-dark);
+            margin-bottom: 8px;
+        }
+
+        .sidebar .subtitle {
+            color: var(--anthropic-mid-gray);
+            font-size: 14px;
+            margin-bottom: 32px;
+            line-height: 1.4;
+        }
+
+        /* Control Sections */
+        .control-section {
+            margin-bottom: 32px;
+        }
+
+        .control-section h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--anthropic-dark);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .control-section h3::before {
+            content: '•';
+            color: var(--anthropic-orange);
+            font-weight: bold;
+        }
+
+        /* Seed Controls */
+        .seed-input {
+            width: 100%;
+            background: var(--anthropic-light);
+            padding: 12px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            margin-bottom: 12px;
+            border: 1px solid var(--anthropic-light-gray);
+            text-align: center;
+        }
+
+        .seed-input:focus {
+            outline: none;
+            border-color: var(--anthropic-orange);
+            box-shadow: 0 0 0 2px rgba(217, 119, 87, 0.1);
+            background: white;
+        }
+
+        .seed-controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .regen-button {
+            margin-bottom: 0;
+        }
+
+        /* Parameter Controls */
+        .control-group {
+            margin-bottom: 20px;
+        }
+
+        .control-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--anthropic-dark);
+            margin-bottom: 8px;
+        }
+
+        .slider-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .slider-container input[type="range"] {
+            flex: 1;
+            height: 4px;
+            background: var(--anthropic-light-gray);
+            border-radius: 2px;
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .slider-container input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            background: var(--anthropic-orange);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .slider-container input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.1);
+            background: #c86641;
+        }
+
+        .slider-container input[type="range"]::-moz-range-thumb {
+            width: 16px;
+            height: 16px;
+            background: var(--anthropic-orange);
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .value-display {
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            color: var(--anthropic-mid-gray);
+            min-width: 60px;
+            text-align: right;
+        }
+
+        /* Color Pickers */
+        .color-group {
+            margin-bottom: 16px;
+        }
+
+        .color-group label {
+            display: block;
+            font-size: 12px;
+            color: var(--anthropic-mid-gray);
+            margin-bottom: 4px;
+        }
+
+        .color-picker-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .color-picker-container input[type="color"] {
+            width: 32px;
+            height: 32px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            background: none;
+            padding: 0;
+        }
+
+        .color-value {
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            color: var(--anthropic-mid-gray);
+        }
+
+        /* Buttons */
+        .button {
+            background: var(--anthropic-orange);
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            width: 100%;
+        }
+
+        .button:hover {
+            background: #c86641;
+            transform: translateY(-1px);
+        }
+
+        .button:active {
+            transform: translateY(0);
+        }
+
+        .button.secondary {
+            background: var(--anthropic-blue);
+        }
+
+        .button.secondary:hover {
+            background: #5a8bb8;
+        }
+
+        .button.tertiary {
+            background: var(--anthropic-green);
+        }
+
+        .button.tertiary:hover {
+            background: #6b7b52;
+        }
+
+        .button-row {
+            display: flex;
+            gap: 8px;
+        }
+
+        .button-row .button {
+            flex: 1;
+        }
+
+        /* Canvas Area */
+        .canvas-area {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 0;
+        }
+
+        #canvas-container {
+            width: 100%;
+            max-width: 1000px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(20, 20, 19, 0.1);
+            background: white;
+        }
+
+        #canvas-container canvas {
+            display: block;
+            width: 100% !important;
+            height: auto !important;
+        }
+
+        /* Loading State */
+        .loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--anthropic-mid-gray);
+        }
+
+        /* Responsive - Stack on mobile */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            .canvas-area {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 控件骨架：按作品调整标题、参数与配色，保留可用的种子与操作入口。 -->
+        <fieldset id="art-controls" class="sidebar" disabled>
+            <h1>算法艺术创作模板</h1>
+            <div class="subtitle">按主题填写算法、标题和简介，再探索种子与参数。</div>
+
+            <div class="control-section">
+                <h3><label for="seed-input">随机种子</label></h3>
+                <input type="number" id="seed-input" class="seed-input" min="1" max="2147483647" step="1" value="12345" onchange="updateSeed()">
+                <div class="seed-controls">
+                    <button type="button" class="button secondary" onclick="previousSeed()">← 上一个</button>
+                    <button type="button" class="button secondary" onclick="nextSeed()">下一个 →</button>
+                </div>
+                <button type="button" class="button tertiary regen-button" onclick="randomSeedAndUpdate()">随机种子</button>
+            </div>
+
+            <!-- 示例参数：替换时同步维护默认值、data-param 和对应显示值。 -->
+            <div class="control-section">
+                <h3>参数</h3>
+                <div class="control-group">
+                    <label for="particleCount">粒子数量</label>
+                    <div class="slider-container">
+                        <input type="range" id="particleCount" data-param="particleCount" min="1000" max="10000" step="500" value="5000" oninput="updateParam('particleCount', this.value)" onchange="initializeSystem()">
+                        <span class="value-display" id="particleCount-value">5000</span>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label for="flowSpeed">流动速度</label>
+                    <div class="slider-container">
+                        <input type="range" id="flowSpeed" data-param="flowSpeed" min="0.1" max="2.0" step="0.1" value="0.5" oninput="updateParam('flowSpeed', this.value)" onchange="initializeSystem()">
+                        <span class="value-display" id="flowSpeed-value">0.5</span>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label for="noiseScale">噪声尺度</label>
+                    <div class="slider-container">
+                        <input type="range" id="noiseScale" data-param="noiseScale" min="0.001" max="0.02" step="0.001" value="0.005" oninput="updateParam('noiseScale', this.value)" onchange="initializeSystem()">
+                        <span class="value-display" id="noiseScale-value">0.005</span>
+                    </div>
+                </div>
+                <div class="control-group">
+                    <label for="trailLength">轨迹长度</label>
+                    <div class="slider-container">
+                        <input type="range" id="trailLength" data-param="trailLength" min="2" max="20" step="1" value="8" oninput="updateParam('trailLength', this.value)" onchange="initializeSystem()">
+                        <span class="value-display" id="trailLength-value">8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 可选配色区：同步逻辑按现有控件读取，整区移除不影响重置。 -->
+            <div class="control-section">
+                <h3>颜色</h3>
+                <div class="color-group">
+                    <label for="color1">主色</label>
+                    <div class="color-picker-container">
+                        <input type="color" id="color1" data-color-index="0" value="#d97757" onchange="updateColor(0, this.value)">
+                        <span class="color-value" id="color1-value">#d97757</span>
+                    </div>
+                </div>
+                <div class="color-group">
+                    <label for="color2">辅助色</label>
+                    <div class="color-picker-container">
+                        <input type="color" id="color2" data-color-index="1" value="#6a9bcc" onchange="updateColor(1, this.value)">
+                        <span class="color-value" id="color2-value">#6a9bcc</span>
+                    </div>
+                </div>
+                <div class="color-group">
+                    <label for="color3">强调色</label>
+                    <div class="color-picker-container">
+                        <input type="color" id="color3" data-color-index="2" value="#788c5d" onchange="updateColor(2, this.value)">
+                        <span class="color-value" id="color3-value">#788c5d</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-section">
+                <h3>操作</h3>
+                <div class="button-row">
+                    <button type="button" class="button" onclick="initializeSystem()">重新生成</button>
+                    <button type="button" class="button secondary" onclick="resetParameters()">恢复默认</button>
+                </div>
+                <button type="button" class="button tertiary" style="margin-top: 8px" onclick="exportImage()">下载 PNG</button>
+            </div>
+        </fieldset>
+
+        <div class="canvas-area">
+            <div id="canvas-container">
+                <div id="art-status" class="loading" role="status">正在加载画布…</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 示例参数：按作品替换。新增嵌套状态时，同时维护默认值复制方式。
+        const defaultParams = {
+            seed: 12345,
+            particleCount: 5000,
+            flowSpeed: 0.5,
+            noiseScale: 0.005,
+            trailLength: 8,
+            colorPalette: ['#d97757', '#6a9bcc', '#788c5d']
+        };
+        let params = {...defaultParams, colorPalette: [...defaultParams.colorPalette]};
+        const MIN_SEED = 1;
+        const MAX_SEED = 2147483647;
+        const ANIMATED = false; // 动画作品改为 true，并在 drawArtwork 中按步演化。
+        let canvasReady = false;
+        let simulationStep = 0;
+        let entities = [];
+
+        function setup() {
+            pixelDensity(1);
+            const canvas = createCanvas(1200, 1200);
+            canvas.parent('canvas-container');
+            canvasReady = true;
+            noLoop();
+            syncControls();
+            initializeSystem();
+            document.getElementById('art-controls').disabled = false;
+            // 完成作品算法后，将此提示替换为作品说明或移除。
+            document.getElementById('art-status').textContent = '模板已就绪，请填写作品算法。';
+        }
+
+        function initializeSystem() {
+            if (!canvasReady) return;
+            randomSeed(params.seed);
+            noiseSeed(params.seed);
+            entities = [];
+            simulationStep = 0;
+            background(250, 249, 245);
+            initializeArtwork();
+            if (ANIMATED) loop();
+            else redraw();
+        }
+
+        // 算法区：在此创建受种子控制的实体、场或几何结构。
+        // 这是有意保留的创作入口，不包含默认流场或已完成的艺术算法。
+        function initializeArtwork() {
+            // 按当前 params 初始化 entities 与作品特有状态。
+        }
+
+        function draw() {
+            drawArtwork();
+            simulationStep++;
+        }
+
+        function drawArtwork() {
+            // 静态作品：绘制当前生成结果。
+            // 动画作品：每次调用推进一个确定的模拟步，再绘制。
+            // 使用 simulationStep 代替不能随重建归零的 frameCount。
+        }
+
+        // 拖动时同步参数和显示；提交变化时重建，避免每次 input 都全量分配。
+        function updateParam(paramName, value) {
+            const numericValue = Number(value);
+            if (!Number.isFinite(numericValue)) return;
+            params[paramName] = numericValue;
+            document.getElementById(paramName + '-value').textContent = numericValue;
+        }
+
+        function updateColor(index, value) {
+            params.colorPalette[index] = value;
+            syncControls();
+            initializeSystem();
+        }
+
+        function syncControls() {
+            updateSeedDisplay();
+            document.querySelectorAll('[data-param]').forEach(input => {
+                const value = params[input.dataset.param];
+                input.value = value;
+                document.getElementById(input.id + '-value').textContent = value;
+            });
+            document.querySelectorAll('[data-color-index]').forEach(input => {
+                const value = params.colorPalette[Number(input.dataset.colorIndex)];
+                input.value = value;
+                document.getElementById(input.id + '-value').textContent = value;
+            });
+        }
+
+        function updateSeedDisplay() {
+            document.getElementById('seed-input').value = params.seed;
+        }
+
+        function applySeed(seed) {
+            if (Number.isInteger(seed) && seed >= MIN_SEED && seed <= MAX_SEED) {
+                params.seed = seed;
+                initializeSystem();
+            }
+            updateSeedDisplay();
+        }
+
+        function updateSeed() {
+            applySeed(Number(document.getElementById('seed-input').value));
+        }
+
+        function previousSeed() {
+            applySeed(Math.max(MIN_SEED, params.seed - 1));
+        }
+
+        function nextSeed() {
+            applySeed(Math.min(MAX_SEED, params.seed + 1));
+        }
+
+        function randomSeedAndUpdate() {
+            // 此处仅选择新种子；作品中的随机变化使用已播种的 random()。
+            applySeed(Math.floor(Math.random() * (MAX_SEED - MIN_SEED + 1)) + MIN_SEED);
+        }
+
+        function resetParameters() {
+            params = {...defaultParams, colorPalette: [...defaultParams.colorPalette]};
+            syncControls();
+            initializeSystem();
+        }
+
+        function exportImage() {
+            if (!canvasReady) return;
+            saveCanvas('generative-art-' + params.seed + '-step-' + simulationStep, 'png');
+        }
+
+        window.addEventListener('load', function() {
+            if (typeof window.p5 === 'undefined') {
+                document.getElementById('art-status').textContent = '未能加载绘图库，请检查网络或使用离线依赖。';
+            }
+        });
+    </script>
+</body>
+</html>
