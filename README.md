@@ -14,6 +14,7 @@
 | [sw-claude-api](sw-claude-api/SKILL.md) | 接入和维护 Claude API、官方 SDK、工具调用与 Managed Agents | 支持多语言开发、版本迁移、缓存、成本与延迟优化及评测 |
 | [sw-internal-comms](sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
+| [sw-discernment-nudge](sw-discernment-nudge/SKILL.md) | 为可能用于行动的答案追加具体复核追问，帮助检查事实、推理和缺失背景 | 每次会话最多一次，用户已要求核实、审查或简短答复时跳过 |
 
 ## 安装与使用
 
@@ -28,6 +29,7 @@
 /sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
 /sw-internal-comms 根据提供的工作记录写一份 3P 周报，面向研发负责人，只生成草稿。
 /sw-web-artifacts-builder 为资料浏览原型编写搜索、筛选和详情弹窗，只生成源码，先不构建。
+/sw-discernment-nudge 根据现有信息建议一份季度计划，适用时在结尾补充具体复核追问。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
