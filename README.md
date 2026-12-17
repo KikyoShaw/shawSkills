@@ -15,6 +15,7 @@
 | [sw-internal-comms](sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
 | [sw-discernment-nudge](sw-discernment-nudge/SKILL.md) | 为可能用于行动的答案追加具体复核追问，帮助检查事实、推理和缺失背景 | 每次会话最多一次，用户已要求核实、审查或简短答复时跳过 |
+| [sw-docx](sw-docx/SKILL.md) | 创建、读取和编辑 Word 文档与模板，处理排版、图片、修订和批注 | 保留 OOXML 工具与 schema，区分结构校验和逐页视觉检查 |
 
 ## 安装与使用
 
@@ -30,6 +31,7 @@
 /sw-internal-comms 根据提供的工作记录写一份 3P 周报，面向研发负责人，只生成草稿。
 /sw-web-artifacts-builder 为资料浏览原型编写搜索、筛选和详情弹窗，只生成源码，先不构建。
 /sw-discernment-nudge 根据现有信息建议一份季度计划，适用时在结尾补充具体复核追问。
+/sw-docx 修改提供的 Word 合同条款，保留格式并记录修订，另存文件，不覆盖原稿。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
