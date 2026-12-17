@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向前端视觉设计、网页交互检查、文档协作、MCP 开发与工作流复用的 Skills 集合。
+面向前端视觉设计、网页交互检查、文档协作、MCP 与 Claude API 开发的 Skills 集合。
 
 ## 技能
 
@@ -11,6 +11,7 @@
 | [sw-doc-coauthoring](sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
 | [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
+| [sw-claude-api](sw-claude-api/SKILL.md) | 接入和维护 Claude API、官方 SDK、工具调用与 Managed Agents | 支持多语言开发、版本迁移、缓存、成本与延迟优化及评测 |
 
 ## 安装与使用
 
@@ -22,6 +23,7 @@
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
 /sw-webapp-testing 检查本地页面的搜索和分页，使用已经运行的服务，保留截图和控制台错误。
+/sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
