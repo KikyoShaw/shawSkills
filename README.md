@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向前端视觉设计、网页交互检查、文档协作、MCP 与 Claude API 开发的 Skills 集合。
+面向前端视觉设计、网页交互检查、文档协作、内部沟通、MCP 与 Claude API 开发的 Skills 集合。
 
 ## 技能
 
@@ -12,6 +12,7 @@
 | [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
 | [sw-claude-api](sw-claude-api/SKILL.md) | 接入和维护 Claude API、官方 SDK、工具调用与 Managed Agents | 支持多语言开发、版本迁移、缓存、成本与延迟优化及评测 |
+| [sw-internal-comms](sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
 
 ## 安装与使用
 
@@ -24,6 +25,7 @@
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
 /sw-webapp-testing 检查本地页面的搜索和分页，使用已经运行的服务，保留截图和控制台错误。
 /sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
+/sw-internal-comms 根据提供的工作记录写一份 3P 周报，面向研发负责人，只生成草稿。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
