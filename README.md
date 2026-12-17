@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向前端设计与交互原型、算法艺术、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向前端设计与交互原型、算法艺术、静态视觉作品、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [sw-frontend-design](design-skills/sw-frontend-design/SKILL.md) | 设计页面的配色、字体、布局、动效和文案，支持新建页面、原型及已有界面调整 | 根据产品主题设计，尊重已有品牌、设计稿和组件 |
 | [sw-algorithmic-art](design-skills/sw-algorithmic-art/SKILL.md) | 用 p5.js 创作算法艺术，支持种子导航、参数探索及 PNG 下载 | 从创作理念推导原创算法，交付理念与单个 HTML；模板为待填算法的骨架 |
+| [sw-canvas-design](design-skills/sw-canvas-design/SKILL.md) | 设计海报、封面与静态艺术作品，支持单页及多页 PDF／PNG | 从设计理念组织构图、配色与排版，附字体资源，尊重文案、品牌和输出要求 |
 
 ### 开发与测试 · development-skills
 
@@ -52,6 +53,7 @@
 ```text
 /sw-frontend-design 开发一个UI样式，先给配色、字体和布局方案。
 /sw-algorithmic-art 创作有潮汐与沉积感的生成艺术，种子 42，只交付理念与 HTML 源码。
+/sw-canvas-design 为“夜间植物观察”设计展览海报，保留给定文案，交付理念与单页 PDF。
 /sw-skill-creator 把已确认的工作流程整理成skills，只编写文件，不运行评测。
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
