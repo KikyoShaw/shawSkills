@@ -1,3 +1,4 @@
+# 已调整示例路径、日志编码与资源清理。
 from pathlib import Path
 import tempfile
 from playwright.sync_api import sync_playwright

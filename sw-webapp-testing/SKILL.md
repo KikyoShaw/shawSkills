@@ -138,7 +138,7 @@ with sync_playwright() as p:
 | 用 `file://` 操作本地 HTML | [static_html_automation.py](examples/static_html_automation.py) |
 | 导航前监听并采集控制台消息 | [console_logging.py](examples/console_logging.py) |
 
-先阅读本次需要的示例，不执行未替换的页面地址或文件路径。需要修改服务管理行为、核对故障或确认清理范围时再读辅助脚本源码。
+先阅读本次需要的示例，不执行未替换的页面地址或文件路径。这些脚本演示操作与采集，不包含完整的业务验收断言，作为回归检查时应补上实际预期。需要修改服务管理行为、核对故障或确认清理范围时再读辅助脚本源码。
 
 ## 失败、续接与交付
 

@@ -1,3 +1,4 @@
+# 已调整文件 URL、截图路径与资源清理。
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import tempfile
