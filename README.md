@@ -1,27 +1,52 @@
 # Shaw Skills
 
-面向前端设计与交互原型、网页交互检查、文档与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合。
+面向前端设计与交互原型、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
-## 技能
+## Skills 分类
+
+### 视觉设计 · design-skills
 
 | 技能 | 作用 | 说明 |
 |---|---|---|
-| [sw-frontend-design](sw-frontend-design/SKILL.md) | 设计页面的配色、字体、布局、动效和文案，支持新建页面、原型及已有界面调整 | 根据产品主题设计，尊重已有品牌、设计稿和组件 |
-| [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、精简和改进 Skill，支持效果对比、人工评审、盲评、触发优化与打包 | 工具依赖与运行限制见 [使用说明](sw-skill-creator/README.md) |
-| [sw-doc-coauthoring](sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
-| [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
-| [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
-| [sw-claude-api](sw-claude-api/SKILL.md) | 接入和维护 Claude API、官方 SDK、工具调用与 Managed Agents | 支持多语言开发、版本迁移、缓存、成本与延迟优化及评测 |
-| [sw-internal-comms](sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
-| [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
-| [sw-discernment-nudge](sw-discernment-nudge/SKILL.md) | 为可能用于行动的答案追加具体复核追问，帮助检查事实、推理和缺失背景 | 每次会话最多一次，用户已要求核实、审查或简短答复时跳过 |
-| [sw-docx](sw-docx/SKILL.md) | 创建、读取和编辑 Word 文档与模板，处理排版、图片、修订和批注 | 保留 OOXML 工具与 schema，区分结构校验和逐页视觉检查 |
-| [sw-pdf](sw-pdf/SKILL.md) | 读取、提取、创建和处理 PDF，支持表格、OCR、表单和页面转换 | 保留表单坐标、边界框和脚本工具契约，执行需具备相应依赖与授权 |
-| [sw-pptx](sw-pptx/SKILL.md) | 创建、读取和编辑演示文稿与模板，处理主题、版式、原生图表及备注 | 保留配套工具与 schema，区分内容、结构和逐页视觉检查 |
+| [sw-frontend-design](design-skills/sw-frontend-design/SKILL.md) | 设计页面的配色、字体、布局、动效和文案，支持新建页面、原型及已有界面调整 | 根据产品主题设计，尊重已有品牌、设计稿和组件 |
+
+### 开发与测试 · development-skills
+
+| 技能 | 作用 | 说明 |
+|---|---|---|
+| [sw-claude-api](development-skills/sw-claude-api/SKILL.md) | 接入和维护 Claude API、官方 SDK、工具调用与 Managed Agents | 支持多语言开发、版本迁移、缓存、成本与延迟优化及评测 |
+| [sw-mcp-builder](development-skills/sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
+| [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
+| [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
+
+### 文档与办公文件 · document-skills
+
+| 技能 | 作用 | 说明 |
+|---|---|---|
+| [sw-docx](document-skills/sw-docx/SKILL.md) | 创建、读取和编辑 Word 文档与模板，处理排版、图片、修订和批注 | 保留 OOXML 工具与 schema，区分结构校验和逐页视觉检查 |
+| [sw-pdf](document-skills/sw-pdf/SKILL.md) | 读取、提取、创建和处理 PDF，支持表格、OCR、表单和页面转换 | 保留表单坐标、边界框和脚本工具契约，执行需具备相应依赖与授权 |
+| [sw-pptx](document-skills/sw-pptx/SKILL.md) | 创建、读取和编辑演示文稿与模板，处理主题、版式、原生图表及备注 | 保留配套工具与 schema，区分内容、结构和逐页视觉检查 |
+| [sw-xlsx](document-skills/sw-xlsx/SKILL.md) | 创建、清洗和分析电子表格，处理公式、格式、图表与 CSV／TSV | 保留公式、缓存、重算与模板约定，区分计算和业务正确性 |
+
+### 写作与沟通 · writing-skills
+
+| 技能 | 作用 | 说明 |
+|---|---|---|
+| [sw-doc-coauthoring](writing-skills/sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
+| [sw-internal-comms](writing-skills/sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
+
+### 通用辅助 · general-skills
+
+| 技能 | 作用 | 说明 |
+|---|---|---|
+| [sw-skill-creator](general-skills/sw-skill-creator/SKILL.md) | 创建、精简和改进 Skill，支持效果对比、人工评审、盲评、触发优化与打包 | 工具依赖与运行限制见 [使用说明](general-skills/sw-skill-creator/README.md) |
+| [sw-discernment-nudge](general-skills/sw-discernment-nudge/SKILL.md) | 为可能用于行动的答案追加具体复核追问，帮助检查事实、推理和缺失背景 | 每次会话最多一次，用户已要求核实、审查或简短答复时跳过 |
 
 ## 安装与使用
 
-将需要的**整个技能目录**复制到 Claude Code 用户级目录 `~/.claude/skills/`；Windows 通常为 `%USERPROFILE%\.claude\skills\`。未识别时重新打开会话或刷新技能列表。
+从分类目录中选择需要的**整个 Skill 目录**，例如 `document-skills/sw-docx/`，保留其中的全部资源。分类目录用于仓库组织，不改变 Skill 名称或调用命令。
+
+将所选 Skill 目录复制到 Claude Code 用户级目录 `~/.claude/skills/`；Windows 通常为 `%USERPROFILE%\.claude\skills\`。未识别时重新打开会话或刷新技能列表。
 
 ```text
 /sw-frontend-design 开发一个UI样式，先给配色、字体和布局方案。
@@ -36,12 +61,13 @@
 /sw-docx 修改提供的 Word 合同条款，保留格式并记录修订，另存文件，不覆盖原稿。
 /sw-pdf 从这个 PDF 提取正文和表格，先说明扫描件或文本型处理方式。
 /sw-pptx 按提供的模板制作项目汇报，保留可编辑图表与演讲备注，另存新文件。
+/sw-xlsx 清理提供的明细表，保留字段类型、原有公式与格式，另存结果，不覆盖原文件。
 ```
 
 请求中说明目标、输入材料、已有约束和预期交付。自然语言也可用于选用技能，具体取决于宿主机制；实际执行遵循项目规则和已有授权。
 
 ## 维护与参考
 
-- [Skills 编写指南](Skills编写指南.md)：新增或维护技能时参考，并同步更新本页索引。
+- [Skills 编写指南](Skills编写指南.md)：新增或维护技能时参考。新增 Skills 放入对应分类，并同步更新本页索引。
 - 各技能的具体用法与执行规则见对应的 `SKILL.md`。
 - 参考项目：[Anthropic Skills](https://github.com/anthropics/skills)。借鉴其技能设计与工作流程，结合实际使用场景持续整理与完善。
