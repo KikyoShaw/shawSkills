@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档体系、格式转换、图源码、表格与演示制作、岗位定向简历、内部沟通、转储取证分析、ASP.NET Core、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档体系、格式转换、图源码、表格与演示制作、岗位定向简历、内部沟通、转储取证分析、Git 协作、ASP.NET Core、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -39,6 +39,7 @@
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 按格式分析崩溃、内存、线程与堆保留证据，覆盖 Windows、原生 core 和 JVM 堆工作流 | 附标准 MDMP 只读概览脚本，按需使用调试器与 MAT，区分快照事实、候选和未知 |
 | [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 为 ASP.NET Core Web 应用选型、开发、审查、重构和升级 | 按目标框架与应用模型读取专题，覆盖 API、页面、安全、数据和运维，运行按实际授权处理 |
+| [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 组织 Git 分支、提交与 PR、同步冲突、发布和恢复流程 | 先核仓库状态与任务范围，按实际授权处理本地、历史与远端操作，不默认清理或改全局配置 |
 
 ### 文档与办公文件 · document-skills
 
@@ -104,6 +105,7 @@ Figma 专项按 [技能组依赖表](figma-skills/README.md) 同时复制必需�
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
 /sw-dump-analysis 分析这份转储或已有报告，先确认格式、进程身份、捕获范围与符号，保留证据不足项。
+/sw-git-workflow 根据选定改动起草提交说明和 PR 描述，保留其他工作，不提交或推送。
 /sw-aspnet-core 审查这个 Web API 的认证、服务生命周期与响应处理，沿用目标框架，只给建议。
 /sw-webapp-testing 检查本地页面的搜索和分页，使用已经运行的服务，保留截图和控制台错误。
 /sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
