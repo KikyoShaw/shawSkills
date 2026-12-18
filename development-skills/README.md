@@ -11,6 +11,7 @@
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
 | [sw-test-generation](sw-test-generation/SKILL.md) | 整理测试场景，补充能检查真实结果的测试。 |
+| [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 | [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
@@ -31,6 +32,7 @@
 /sw-web-artifacts-builder 为资料页面添加搜索、筛选和详情弹窗，只写代码，先不运行。
 /sw-webapp-testing 检查已经运行的网页，看看搜索和翻页是否正常，保留截图与错误信息。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
+/sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
 /sw-aspnet-core 检查这个服务的登录、权限和错误响应，沿用现有版本，先只给建议。
 /sw-git-workflow 根据选定改动起草提交说明，保留其他工作，不提交或推送。

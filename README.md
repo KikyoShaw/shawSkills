@@ -36,6 +36,7 @@
 | [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作是否正常，收集截图和错误信息。 |
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
+| [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
 | [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 | [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 帮助处理 Git 分支、提交、合并冲突和版本发布。 |
