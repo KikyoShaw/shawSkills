@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、岗位定向简历、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、岗位定向简历、内部沟通、转储取证分析、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -36,6 +36,7 @@
 | [sw-mcp-builder](development-skills/sw-mcp-builder/SKILL.md) | 设计、实现和改进 MCP 服务器，支持 TypeScript、Python 及工具效果评测 | 按项目 SDK 版本选择指南，处理鉴权、分页和资源生命周期 |
 | [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 构建多组件 React 交互产物，并按需打包为单个 HTML | 包含初始化、UI 组件和打包脚本，执行需具备相应环境与授权 |
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 使用 Playwright 检查本地网页交互、采集截图和控制台日志 | 支持静态 HTML、已运行应用及单个或多个开发服务 |
+| [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 按格式分析崩溃、内存、线程与堆保留证据，覆盖 Windows、原生 core 和 JVM 堆工作流 | 附标准 MDMP 只读概览脚本，按需使用调试器与 MAT，区分快照事实、候选和未知 |
 
 ### 文档与办公文件 · document-skills
 
@@ -85,6 +86,7 @@ Figma 专项按 [技能组依赖表](figma-skills/README.md) 同时复制必需�
 /sw-skill-creator 把已确认的工作流程整理成skills，只编写文件，不运行评测。
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
+/sw-dump-analysis 分析这份转储或已有报告，先确认格式、进程身份、捕获范围与符号，保留证据不足项。
 /sw-webapp-testing 检查本地页面的搜索和分页，使用已经运行的服务，保留截图和控制台错误。
 /sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
 /sw-internal-comms 根据提供的工作记录写一份 3P 周报，面向研发负责人，只生成草稿。
