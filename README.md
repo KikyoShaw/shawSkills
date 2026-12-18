@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、岗位定向简历、内部沟通、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -52,6 +52,7 @@
 |---|---|---|
 | [sw-doc-coauthoring](writing-skills/sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
 | [sw-internal-comms](writing-skills/sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
+| [sw-tailored-resume-generator](writing-skills/sw-tailored-resume-generator/SKILL.md) | 根据岗位要求调整真实履历，支持匹配分析、定向改写与多岗位版本 | 缺失技能和指标不补造，默认交付文本，文件导出与 ATS 检查按实际能力处理 |
 
 ### 通用辅助 · general-skills
 
@@ -87,6 +88,7 @@ Figma 专项按 [技能组依赖表](figma-skills/README.md) 同时复制必需�
 /sw-webapp-testing 检查本地页面的搜索和分页，使用已经运行的服务，保留截图和控制台错误。
 /sw-claude-api 为现有 TypeScript 服务设计 Claude 流式接口，保留依赖和模型，先给方案，不调用 API。
 /sw-internal-comms 根据提供的工作记录写一份 3P 周报，面向研发负责人，只生成草稿。
+/sw-tailored-resume-generator 根据这份岗位描述调整我的现有简历，保留事实，缺失指标不编造，输出 Markdown。
 /sw-web-artifacts-builder 为资料浏览原型编写搜索、筛选和详情弹窗，只生成源码，先不构建。
 /sw-discernment-nudge 根据现有信息建议一份季度计划，适用时在结尾补充具体复核追问。
 /sw-docx 修改提供的 Word 合同条款，保留格式并记录修订，另存文件，不覆盖原稿。
