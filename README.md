@@ -1,6 +1,6 @@
 # Shaw Skills
 
-面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档、表格与演示制作、岗位定向简历、内部沟通、转储取证分析、ASP.NET Core、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
+面向 Figma 设计与代码协作、前端设计与交互原型、算法艺术、静态视觉作品、动画 GIF、配色与字体主题、网页交互检查、文档体系、格式转换、图源码、表格与演示制作、岗位定向简历、内部沟通、转储取证分析、ASP.NET Core、MCP 与 Claude API 开发的 Skills 集合，按功能分类维护。
 
 ## Skills 分类
 
@@ -27,6 +27,7 @@
 | [sw-canvas-design](design-skills/sw-canvas-design/SKILL.md) | 设计海报、封面与静态艺术作品，支持单页及多页 PDF／PNG | 从设计理念组织构图、配色与排版，附字体资源，尊重文案、品牌和输出要求 |
 | [sw-theme-factory](design-skills/sw-theme-factory/SKILL.md) | 为演示、文档、报告和 HTML 统一配色与字体，支持预设及自定义主题 | 附 10 套主题定义与展示 PDF，按颜色和文字角色应用，保留内容与语义 |
 | [sw-slack-gif-creator](design-skills/sw-slack-gif-creator/SKILL.md) | 制作面向 Slack 的 Emoji 与消息动画 GIF，支持素材处理、逐帧绘制及体积优化 | 附 GIF 构建、绘制、缓动与检查工具，区分包内检查和实际平台接收结果 |
+| [sw-refactoring-ui](design-skills/sw-refactoring-ui/SKILL.md) | 诊断并改进已有界面的层级、布局、尺度、配色及操作状态 | 按用户影响组织改进，按需处理可访问性、主题、动效和数据表达；不以主观分数代替验证 |
 
 ### 开发与测试 · development-skills
 
@@ -47,6 +48,11 @@
 | [sw-pdf](document-skills/sw-pdf/SKILL.md) | 读取、提取、创建和处理 PDF，支持表格、OCR、表单和页面转换 | 保留表单坐标、边界框和脚本工具契约，执行需具备相应依赖与授权 |
 | [sw-pptx](document-skills/sw-pptx/SKILL.md) | 创建、读取和编辑演示文稿与模板，处理主题、版式、原生图表及备注 | 保留配套工具与 schema，区分内容、结构和逐页视觉检查 |
 | [sw-xlsx](document-skills/sw-xlsx/SKILL.md) | 创建、清洗和分析电子表格，处理公式、格式、图表与 CSV／TSV | 保留公式、缓存、重算与模板约定，区分计算和业务正确性 |
+| [sw-document-to-markdown](document-skills/sw-document-to-markdown/SKILL.md) | 组织 MarkItDown 的文本提取、CLI/SDK、批量及 OCR 工作流 | 按实际格式、插件与后端分流，本地入口不等于整条链离线 |
+| [sw-diagram-source](document-skills/sw-diagram-source/SKILL.md) | 根据事实编写 Mermaid 和 PlantUML 图源码 | 保留分协议指南与例库，版本、渲染器和远程库按实际条件处理 |
+| [sw-processon](document-skills/sw-processon/SKILL.md) | 整理离线脑图大纲或按授权生成、渲染 ProcessOn 图形 | 离线和远程分支清楚，保留客户端、真实输出和失败边界 |
+
+选型、组合与安装说明见 [文档工作流导航](document-skills/README.md)。
 
 ### 写作与沟通 · writing-skills
 
@@ -55,6 +61,9 @@
 | [sw-doc-coauthoring](writing-skills/sw-doc-coauthoring/SKILL.md) | 协作撰写需求文档、技术方案、提案与决策记录，支持分章节迭代和读者检查 | 复用已有材料和模板，支持直接起草及局部修订 |
 | [sw-internal-comms](writing-skills/sw-internal-comms/SKILL.md) | 撰写 3P 周报、公司简报、FAQ、管理层更新及事件通报 | 按沟通类型选择格式，依据已有材料生成可审阅草稿 |
 | [sw-tailored-resume-generator](writing-skills/sw-tailored-resume-generator/SKILL.md) | 根据岗位要求调整真实履历，支持匹配分析、定向改写与多岗位版本 | 缺失技能和指标不补造，默认交付文本，文件导出与 ATS 检查按实际能力处理 |
+| [sw-api-doc-generator](writing-skills/sw-api-doc-generator/SKILL.md) | 从 OpenAPI 与源码整理接口文档、清单与契约差异 | 记录字段、鉴权和错误的真实证据，清单工具不替代完整契约解析 |
+| [sw-product-docs](writing-skills/sw-product-docs/SKILL.md) | 按产品、版本、模块、交付及架构组织文档体系 | 按需选择模板和剖面，保持占位、事实和跨文档关系一致 |
+| [sw-technical-guide](writing-skills/sw-technical-guide/SKILL.md) | 编写教程、集成、部署与排错指南 | 区分环境前提、命令副作用、预期结果与实际验证记录 |
 
 ### 通用辅助 · general-skills
 
@@ -84,6 +93,13 @@ Figma 专项按 [技能组依赖表](figma-skills/README.md) 同时复制必需�
 /sw-canvas-design 为“夜间植物观察”设计展览海报，保留给定文案，交付理念与单页 PDF。
 /sw-theme-factory 为年度报告比较三套主题，先给配色和字体建议，不修改文件。
 /sw-slack-gif-creator 制作一个循环弹跳的 Slack Emoji GIF，128×128，只编写生成源码，先不运行。
+/sw-refactoring-ui 诊断现有页面的层级与操作状态，先给具体改进建议，不启动页面。
+/sw-api-doc-generator 根据已有契约与源码整理接口文档，指出差异，不调用真实接口。
+/sw-product-docs 按已知事实整理产品、版本与模块文档，只生成需要的部分。
+/sw-technical-guide 根据已确认环境写部署教程，命令标明副作用，不实际执行。
+/sw-document-to-markdown 分析这些文件的转换与OCR需求，先给工具和输出方案。
+/sw-diagram-source 将已经确认的流程整理为图源码，先不渲染或联网。
+/sw-processon 将这些资料整理为离线脑图大纲，不调用外部API。
 /sw-skill-creator 把已确认的工作流程整理成skills，只编写文件，不运行评测。
 /sw-doc-coauthoring 根据已有材料写技术方案，读者是研发和测试，先不做独立读者检查。
 /sw-mcp-builder 为内部工单 API 设计 MCP 工具，先分析鉴权、分页和返回结构，不运行服务。
