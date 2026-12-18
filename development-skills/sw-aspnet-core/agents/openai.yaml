@@ -1,0 +1,6 @@
+# 维护说明：已统一技能名称、通用展示和默认提示。
+interface:
+  display_name: "ASP.NET Core"
+  short_description: "用于 ASP.NET Core Web 应用的选型、开发、审查、重构和版本升级"
+  icon_large: "./assets/dotnet-logo.png"
+  default_prompt: "使用 $sw-aspnet-core 处理本次 ASP.NET Core 任务，遵循目标工程的框架、SDK、应用模型与已有执行授权。"
