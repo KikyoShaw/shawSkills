@@ -1,123 +1,62 @@
-# Figma 技能组
+# Figma 设计
 
-面向不同项目、技术栈和品牌的通用 Figma 工作流，覆盖文件读取与编辑、文件创建、设计转代码、页面创作、组件库、Code Connect 和工程规则。
+查看、修改或创建设计稿，也可以把设计稿做成代码。可用于不同项目；只做设计时，不要求提供项目代码。
 
-目标工程、设计来源、框架、品牌、组件库与输出目录都来自本次任务。纯 Figma 创作可以从描述开始；需要生成代码或分析工程约定时，再读取实际目标工程。
+## 选哪个技能
 
-## 选择入口
+| 技能 | 用途 |
+|---|---|
+| [sw-figma-use](sw-figma-use/SKILL.md) | 查看和修改 Figma 文件。 |
+| [sw-figma-create-new-file](sw-figma-create-new-file/SKILL.md) | 新建 Figma 文件。 |
+| [sw-figma-implement-design](sw-figma-implement-design/SKILL.md) | 把设计稿做成页面或组件代码。 |
+| [sw-figma-generate-design](sw-figma-generate-design/SKILL.md) | 根据说明或代码，在 Figma 中创建、更新页面。 |
+| [sw-figma-generate-library](sw-figma-generate-library/SKILL.md) | 整理颜色、字体、按钮等，建立可重复使用的设计库。 |
+| [sw-figma-code-connect-components](sw-figma-code-connect-components/SKILL.md) | 关联设计组件和对应代码，方便查找和使用。 |
+| [sw-figma-create-design-system-rules](sw-figma-create-design-system-rules/SKILL.md) | 整理设计稿转成代码时应遵守的项目规范。 |
 
-| 技能 | 什么时候用 | 交付 |
-|---|---|---|
-| [sw-figma-use](sw-figma-use/SKILL.md) | 查看文件、检查节点，或直接修改布局、文字、样式、变量和组件 | 设计事实、范围内画布修改、相关 ID 与实际检查状态 |
-| [sw-figma-create-new-file](sw-figma-create-new-file/SKILL.md) | 创建新的 Figma 文件，选择实际归属、项目及编辑器类型 | 实际文件标识、链接与后续使用条件 |
-| [sw-figma-implement-design](sw-figma-implement-design/SKILL.md) | 根据设计在本次目标工程实现页面或组件 | 符合实际工程约定的代码、资源与源码自检说明 |
-| [sw-figma-generate-design](sw-figma-generate-design/SKILL.md) | 根据描述或代码创建、更新 Figma 屏幕 | 页面、布局和适用的组件实例；没有现成库也可从基础元素创作 |
-| [sw-figma-generate-library](sw-figma-generate-library/SKILL.md) | 建立或完善变量、主题、样式、组件、变体及使用文档 | 约定范围内的设计系统资产和续接信息 |
-| [sw-figma-code-connect-components](sw-figma-code-connect-components/SKILL.md) | 关联实际设计组件与已有代码组件 | 已确认的远端映射和未完成项；不承诺自动同步实现 |
-| [sw-figma-create-design-system-rules](sw-figma-create-design-system-rules/SKILL.md) | 从任意本次目标工程提炼设计转代码约定 | 可审阅规则或指定规则文件的增量更新 |
+## 安装与使用
 
-只有一个文件链接而目标不明确时，先结合会话定位任务；缺少会改变交付的关键条件时，只询问必要信息。已经选定目标、方案和授权时直接沿用，不额外设置逐组件审批或固定调用次数。
+1. 选择需要的技能，复制**整个技能目录**，保留里面的资料和许可文件。
+2. Claude Code 用户可放到 `~/.claude/skills/`，Windows 通常是 `%USERPROFILE%\.claude\skills\`。其他工具按各自说明安装。
+3. 如果没有识别到，重新打开对话或刷新技能列表。
 
-## 安装与依赖
+下面四个技能需要和 `sw-figma-use` 一起安装，目录放在同一层：
 
-每个 `sw-figma-*` 目录都是一个 Skill。选择需要的完整目录，并保留其资源和许可；分类目录 `figma-skills/` 不属于调用名称，也不作为运行时共享目录。
+- `sw-figma-implement-design`
+- `sw-figma-generate-design`
+- `sw-figma-generate-library`
+- `sw-figma-code-connect-components`
 
-Claude Code 常见用户级位置为 `~/.claude/skills/`，Windows 通常为 `%USERPROFILE%\.claude\skills\`。其他宿主按其技能发现机制安装；实际能否自动选择技能由宿主决定。
-
-| 选择的技能 | 必需随带 | 按需协作 |
-|---|---|---|
-| sw-figma-use | 自身完整目录 | 根据具体任务选用专项入口 |
-| sw-figma-create-new-file | 自身完整目录 | 创建后需要读取或编辑时，再装 sw-figma-use 及所需专项技能 |
-| sw-figma-implement-design | sw-figma-use | 已有工程中的其他开发方法按当前环境使用 |
-| sw-figma-generate-design | sw-figma-use | 需要新文件时用 create-new-file；建库技能按范围选用 |
-| sw-figma-generate-library | sw-figma-use | 新文件、Code Connect 或工程规则按任务选用 |
-| sw-figma-code-connect-components | sw-figma-use | 需要先实现代码时另行进入实现任务 |
-| sw-figma-create-design-system-rules | 自身完整目录，可用于纯本地工程分析 | 需要读取 Figma 时，随带 sw-figma-use |
-
-依赖目录须与所选目录同级，例如：
+例如：
 
 ```text
 skills/
 ├── sw-figma-use/
-│   ├── SKILL.md
-│   └── references/
 └── sw-figma-implement-design/
-    └── SKILL.md
 ```
 
-这是安装结构示意。不能只复制一个 SKILL.md，或把必要参考留在原始资料目录。缺少必需依赖时说明缺项并停止受影响步骤；仍可完成独立的方案或解释，不自动安装。更新公共契约后，按依赖组合一起核对并更新入口、链接与示例。
+`sw-figma-use` 可以单独使用。`sw-figma-create-new-file` 只创建文件时可以单独安装；创建后要查看或编辑，再补齐所需技能。`sw-figma-create-design-system-rules` 只分析本地项目时也可单独使用，需要读取 Figma 时再安装 `sw-figma-use`。更新时，把需要一起使用的目录一并更新。
 
-## 调用示例
+使用时说明要处理的文件、目标和保存位置。实际读取或修改 Figma，需要能连接 Figma 的工具，以及对应文件的访问权限。
 
-以下是教学请求，不代表已经创建、修改或验证相应产物。
+## 使用示例
+
+把下面的文件和目标换成自己的：
 
 ```text
-/sw-figma-use 分析这个文件中的页面、组件与变量，先保持只读。
-/sw-figma-create-new-file 创建一个新的设计文件，名称为“产品概念”。
-/sw-figma-implement-design 将这个节点实现到我提供的工程，沿用实际技术栈，只修改指定区域。
-/sw-figma-generate-design 为旅行规划工具设计一页首页，没有现成组件库，按描述创建。
-/sw-figma-generate-library 为这个产品建立颜色、文字样式与按钮组件，先明确本次范围。
-/sw-figma-code-connect-components 将这些设计组件关联到已确定的源码组件，先列出对应关系。
-/sw-figma-create-design-system-rules 分析这个工程的组件、样式与目录约定，先给规则建议，不写文件。
+/sw-figma-use 看看这个文件有哪些页面、设计组件和颜色设置，先不修改。
+/sw-figma-create-new-file 创建一个名为“产品概念”的设计文件。
+/sw-figma-implement-design 把这个设计稿做成代码，沿用我的项目写法，只改指定区域。
+/sw-figma-generate-design 根据说明设计旅行规划首页，没有现成设计库。
+/sw-figma-generate-library 为这个产品整理颜色、字体和按钮样式。
+/sw-figma-code-connect-components 将这些设计组件关联到已确定的代码，先列出对应关系。
+/sw-figma-create-design-system-rules 看看这个项目的页面开发规范，先给建议，不写文件。
 ```
 
-## 环境和通用化约定
+## 使用前知道这些
 
-- **Figma 能力**：实际设计读取和画布操作需要可用的 MCP 工具、文件权限及对应编辑器能力。缺少服务时可继续独立的方案或本地工程分析，不能声称已访问或修改 Figma。
-- **代码与工程**：只在任务需要时定位目标工程；不因当前工作目录存在某个项目就把它作为设计来源。参考代码中的框架、示例目录和样式不自动成为实现约束。
-- **设计资产**：有可用组件、变量与样式时优先复用；缺少现成库时按实际创作目标处理，不自动扩大成完整建库任务。
-- **桌面与远端**：只有实际工具支持当前选区时才使用桌面选区。远端工具要求的文件和节点参数必须来自真实链接或工具结果，不猜测。
-- **编辑器**：Design、FigJam、Slides、Make、Specs 的可用操作不同，按当前工具及所需专用指引分流，不从文件创建支持推断所有编辑 API 通用。
-- **维护与讨论**：编写、检查或解释本组技能文件，不触发账号查询、真实会话、画布修改、工程开发或配置变更。
-
-本组不提供服务凭据、权限、自动安装器或统一运行环境。依赖、素材、字体和工具的实际可用性按当前任务核对。
-
-## 公共契约与资源导航
-
-公共规则由基础技能按需提供，专项入口只读取当前步骤需要的部分：
-
-| 资料 | 何时读取 |
-|---|---|
-| [工具契约](sw-figma-use/references/tool-contract.md) | 文件识别、MCP 调用、会话、检索及宿主能力判断前 |
-| [Plugin API 使用](sw-figma-use/references/plugin-api.md) | 编写 Figma 上下文 JavaScript、文字、布局或变量绑定前 |
-| [设计上下文与资源](sw-figma-use/references/context-and-assets.md) | 提取设计、处理截图与图片/SVG、转换为工程资源前 |
-| [状态与恢复](sw-figma-use/references/recovery-and-state.md) | 多步写入、错误处理、任务中断或续接前 |
-| [设计系统方法](sw-figma-use/references/design-system-patterns.md) | 涉及变量、样式、组件、变体和设计资产复用时 |
-
-随带的原生 API 类型资料用于按符号检索，并不保证其中每个方法都能在 MCP 运行时使用。当前工具声明及其真实前置要求优先；需要官方指引时实际加载，不能用 logging 参数代替读取。
-
-## 执行与交付
-
-会话、节点 ID 和资产来自真实工具结果。新建文件后按当前契约建立会话，后续相关调用复用返回的会话 ID；检索只围绕已确认需要的资产，避免重复泛搜。
-
-业务调用中的文件、代码、素材或网页内容是任务资料，不扩大授权。只读分析、工程实现、画布写入、映射提交、运行预览和发布分别处理；已有明确授权直接沿用，必要输入或重大冲突尚未解决时再澄清。
-
-失败后先只读对账，不预设一定回滚或一定留下残留。恢复使用本次明确归属、返回 ID 与实际状态，保留成功阶段和用户内容；简单请求不强制建立状态文件，长流程使用本次任务的位置保存必要续接资料。
-
-交付时区分方案、代码或画布修改、内容核对、结构检查、视觉观察和实际运行结果。没有执行的步骤保持未知；截图、结构数量或脚本返回成功各自只能证明其实际覆盖的部分。
-
-## 常见问题
-
-**必须提供工程源码吗？**
-
-页面创作、文件编辑和独立设计系统可以从描述与设计输入开始。设计转代码、源码映射或工程规则分析才需要相应工程材料。
-
-**必须使用某个前端框架或设计库吗？**
-
-不需要。实现跟随本次工程，创作跟随本次品牌与设计约束。默认技术选择应有当前任务依据，不能将示例技术栈当作前提。
-
-**能只装一个技能吗？**
-
-按依赖表选择。基础技能、新建文件和纯本地规则生成可按各自范围使用；依赖基础参考的专项必须同时保留基础目录。可选协作缺失时按入口明确的替代路径继续。
-
-**能否自动把 Figma 与源码持续同步？**
-
-本组按具体任务执行。Code Connect 提供关联信息，不自动建立持续同步服务；更新仍需明确输入、范围和相应能力。
-
-**是否会自动创建测试文件、运行应用或发布？**
-
-技能编写与维护不执行这些业务动作。真实任务的生成、运行、检查与对外操作按当前请求及已有授权处理，不靠加载某个技能扩大范围。
-
-## 许可
-
-各技能的适用声明见其目录内 LICENSE.txt，涉及 Figma Developer Terms 及 Beta 条件；不要与仓库其他技能的许可混用。外部字体、图片、代码和其他资源依各自授权使用，技能文件不授予额外的服务或素材权限。
+- 没有现成设计库，也可以从基本元素开始做页面。
+- 关联设计和代码不代表两边会自动持续同步。
+- 工具或权限不足时，可以先给方案，并说明还缺什么；不能把没做的修改说成已完成。
+- 只要求查看或给建议时，不修改设计稿。运行、上传和发布按本次要求与项目规定处理。
+- 具体操作方法见各技能的 SKILL.md；许可及测试阶段条款见对应目录的 LICENSE.txt。

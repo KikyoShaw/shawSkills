@@ -1,0 +1,43 @@
+# 开发与测试
+
+帮助开发服务和网页、检查程序问题，以及处理 Git 协作。
+
+## 选哪个技能
+
+| 技能 | 用途 |
+|---|---|
+| [sw-claude-api](sw-claude-api/SKILL.md) | 帮助程序接入和使用 Claude。 |
+| [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
+| [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
+| [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
+| [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
+| [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+| [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
+
+## 安装与使用
+
+选择需要的**整个技能目录**，例如 `sw-git-workflow/`，复制到使用工具支持的位置。Claude Code 用户可放到 `~/.claude/skills/`，Windows 通常是 `%USERPROFILE%\.claude\skills\`。没有识别到时，重新打开对话或刷新技能列表。
+
+保留目录里的参考资料、脚本、配套文件和许可说明。不需要安装整个分类，也不需要为了阅读说明就安装所有开发工具。
+
+使用时说明目标项目或文件、遇到的问题、要改哪些部分，以及需要建议、代码还是实际操作。具体工具和环境要求见对应技能的 SKILL.md 或 README。
+
+## 使用示例
+
+```text
+/sw-claude-api 给这个服务设计 Claude 接入方案，保留现有依赖，先不调用接口。
+/sw-mcp-builder 为工单系统设计 MCP 工具，先分析登录验证和返回内容，不运行服务。
+/sw-web-artifacts-builder 为资料页面添加搜索、筛选和详情弹窗，只写代码，先不运行。
+/sw-webapp-testing 检查已经运行的网页，看看搜索和翻页是否正常，保留截图与错误信息。
+/sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
+/sw-aspnet-core 检查这个服务的登录、权限和错误响应，沿用现有版本，先只给建议。
+/sw-git-workflow 根据选定改动起草提交说明，保留其他工作，不提交或推送。
+```
+
+## 使用前知道这些
+
+查看资料或写方案，不会自动启动程序、调用服务、修改数据库或提交代码。需要实际操作时，按本次要求和项目规定处理。
+
+代码检查、编译、测试和实际运行结果分别说明。没有运行的步骤不写成已通过，缺少工具时也可以先完成资料能够支持的分析。
+
+各技能和工具的使用条件不同，具体见对应说明与许可文件。
