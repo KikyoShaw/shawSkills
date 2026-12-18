@@ -76,5 +76,5 @@
 ## 编写与参考
 
 - [技能编写指南](Skills编写指南.md)：新增或修改技能时参考。
-- 参考项目：[Anthropic Skills](https://github.com/anthropics/skills)[Awesome Skills](https://awesomeskill.ai/)
+- 参考项目：[Anthropic Skills](https://github.com/anthropics/skills) / [Awesome Skills](https://awesomeskill.ai/)
 - 部分skill借鉴其技能设计与工作流程，结合实际使用场景持续整理与完善。
