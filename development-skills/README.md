@@ -21,6 +21,7 @@
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 | [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
+| [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
 | [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
 
@@ -47,6 +48,7 @@
 /sw-dependency-audit 审查项目依赖、锁文件和许可证，只做静态分析，不升级依赖。
 /sw-c-development 审查这段 C 代码的内存所有权、指针边界和错误处理，只做静态分析。
 /sw-cpp-development 审查这段 C++ 代码的 RAII、所有权、移动语义和异常安全，只做静态分析。
+/sw-csharp-development 审查这段 C# 代码的空值、异步、异常和资源释放，只做静态分析。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
