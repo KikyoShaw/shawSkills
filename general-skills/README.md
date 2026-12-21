@@ -9,6 +9,7 @@
 | [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、整理和改进技能，按需检查效果或打包分享。 |
 | [sw-youtube-downloader](sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
 | [sw-imagegen](sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
+| [sw-file-organizer](sw-file-organizer/SKILL.md) | 分析目录、查找重复文件，并按批准的计划整理文件。 |
 | [sw-discernment-nudge](sw-discernment-nudge/SKILL.md) | 补充值得确认的问题，帮助检查建议是否可靠。 |
 
 ## 安装与使用
@@ -23,6 +24,7 @@
 /sw-skill-creator 把已经确认的工作步骤整理成技能，只编写文件，先不测试效果。
 /sw-youtube-downloader 把这个 YouTube 视频保存为最高不超过 720p 的 MP4，输出到 ./downloads。
 /sw-imagegen 生成一张网站主图，先整理提示词，不调用 API。
+/sw-file-organizer 分析我的下载目录，先列出结构和重复文件，不要移动或删除。
 /sw-discernment-nudge 根据现有资料给出季度计划建议，适合时补充几个值得确认的问题。
 ```
 

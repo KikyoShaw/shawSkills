@@ -77,6 +77,7 @@
 | [sw-skill-creator](general-skills/sw-skill-creator/SKILL.md) | 创建和改进技能，按需检查效果或打包分享。 |
 | [sw-youtube-downloader](general-skills/sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
 | [sw-imagegen](general-skills/sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
+| [sw-file-organizer](general-skills/sw-file-organizer/SKILL.md) | 分析目录、查找重复文件，并按批准的计划整理文件。 |
 | [sw-discernment-nudge](general-skills/sw-discernment-nudge/SKILL.md) | 补充值得确认的问题，帮助检查建议是否可靠。 |
 
 ## 如何使用
