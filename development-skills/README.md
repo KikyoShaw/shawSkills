@@ -1,33 +1,55 @@
 # 开发与测试
 
-帮助开发服务和网页、检查程序问题，以及处理 Git 协作。
+帮助开发服务和网页、编写多种语言代码、检查质量、定位问题，以及处理 Git 协作。
 
 ## 选哪个技能
 
+### 语言与框架开发
+
 | 技能 | 用途 |
 |---|---|
-| [sw-claude-api](sw-claude-api/SKILL.md) | 帮助程序接入和使用 Claude。 |
-| [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
+| [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
+| [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
+| [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
+| [sw-java-development](sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
+| [sw-javascript-development](sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
+| [sw-ruby-development](sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
+| [sw-typescript-scaffolding](sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
+| [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+
+### Web 与运行时
+
+| 技能 | 用途 |
+|---|---|
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
 | [sw-live-cdp](sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
-| [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，并可从冻结结果生成可复现的曲线和摘要报告。 |
+
+### 质量、测试与安全
+
+| 技能 | 用途 |
+|---|---|
 | [sw-web-design-review](sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
 | [sw-code-review](sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
 | [sw-security-review](sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
 | [sw-dependency-audit](sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
 | [sw-test-generation](sw-test-generation/SKILL.md) | 整理测试场景，补充能检查真实结果的测试。 |
+| [sw-javascript-testing](sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
+
+### 调试、诊断与性能
+
+| 技能 | 用途 |
+|---|---|
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
-| [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
-| [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
-| [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
-| [sw-java-development](sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
-| [sw-javascript-development](sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
-| [sw-javascript-testing](sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
-| [sw-typescript-scaffolding](sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
-| [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
-| [sw-ruby-development](sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
+| [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，并可从冻结结果生成可复现的曲线和摘要报告。 |
+
+### 开发工具与协作
+
+| 技能 | 用途 |
+|---|---|
+| [sw-claude-api](sw-claude-api/SKILL.md) | 帮助程序接入和使用 Claude。 |
+| [sw-mcp-builder](sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
 | [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
 
 ## 安装与使用
@@ -41,28 +63,34 @@
 ## 使用示例
 
 ```text
-/sw-claude-api 给这个服务设计 Claude 接入方案，保留现有依赖，先不调用接口。
-/sw-mcp-builder 为工单系统设计 MCP 工具，先分析登录验证和返回内容，不运行服务。
-/sw-web-artifacts-builder 为资料页面添加搜索、筛选和详情弹窗，只写代码，先不运行。
-/sw-webapp-testing 检查已经运行的网页，看看搜索和翻页是否正常，保留截图与错误信息。
-/sw-live-cdp 列出当前可连接的浏览器页面，查看指定页面的 DOM 和截图，先不要操作页面。
-/sw-performance-monitor 监控指定客户端的 CPU、内存和 GPU；采集完成后，用技能内的 `scripts/generate_report.py` 从冻结结果生成曲线。
-/sw-web-design-review 审查这个 Vue 页面是否有无障碍、响应式和交互规范问题。
-/sw-code-review 审查当前改动，找出高置信的正确性问题和回归风险，先不要修改文件。
-/sw-security-review 审查当前改动中的认证、授权和敏感数据泄露风险，只做静态分析。
-/sw-dependency-audit 审查项目依赖、锁文件和许可证，只做静态分析，不升级依赖。
+# 语言与框架开发
 /sw-c-development 审查这段 C 代码的内存所有权、指针边界和错误处理，只做静态分析。
 /sw-cpp-development 审查这段 C++ 代码的 RAII、所有权、移动语义和异常安全，只做静态分析。
 /sw-csharp-development 审查这段 C# 代码的空值、异步、异常和资源释放，只做静态分析。
 /sw-java-development 审查这段 Java 代码的 Stream、异常和并发问题，只做静态分析。
 /sw-javascript-development 分析这个 JavaScript 异步流程的事件循环、Promise 竞态和错误处理，只做静态分析。
-/sw-javascript-testing 为这个 Vitest 项目补异步、异常和组件测试，先只写测试。
-/sw-typescript-scaffolding 规划一个 Node.js TypeScript API 的目录和工具链，先不创建文件。
 /sw-ruby-development 审查这段 Ruby 代码的 Enumerable、异常处理和资源生命周期，只做静态分析。
-/sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
+/sw-typescript-scaffolding 规划一个 Node.js TypeScript API 的目录和工具链，先不创建文件。
+
+# Web 与运行时
+/sw-webapp-testing 检查已经运行的网页，看看搜索和翻页是否正常，保留截图与错误信息。
+/sw-live-cdp 列出当前可连接的浏览器页面，查看指定页面的 DOM 和截图，先不要操作页面。
+
+# 质量、测试与安全
+/sw-web-design-review 审查这个 Vue 页面是否有无障碍、响应式和交互规范问题。
+/sw-code-review 审查当前改动，找出高置信的正确性问题和回归风险，先不要修改文件。
+/sw-security-review 审查当前改动中的认证、授权和敏感数据泄露风险，只做静态分析。
+/sw-dependency-audit 审查项目依赖、锁文件和许可证，只做静态分析，不升级依赖。
+/sw-javascript-testing 为这个 Vitest 项目补异步、异常和组件测试，先只写测试。
+
+# 调试、诊断与性能
+/sw-performance-monitor 监控指定客户端的 CPU、内存和 GPU；采集完成后，用技能内的 `scripts/generate_report.py` 从冻结结果生成曲线。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
-/sw-aspnet-core 检查这个服务的登录、权限和错误响应，沿用现有版本，先只给建议。
+
+# 开发工具与协作
+/sw-claude-api 给这个服务设计 Claude 接入方案，保留现有依赖，先不调用接口。
+/sw-mcp-builder 为工单系统设计 MCP 工具，先分析登录验证和返回内容，不运行服务。
 /sw-git-workflow 根据选定改动起草提交说明，保留其他工作，不提交或推送。
 ```
 
@@ -72,4 +100,4 @@
 
 代码检查、编译、测试和实际运行结果分别说明。没有运行的步骤不写成已通过，缺少工具时也可以先完成资料能够支持的分析。
 
-各技能和工具的使用条件不同，具体见对应说明与许可文件。
+各技能和工具的使用条件不同，具体见对应说明或许可文件。
