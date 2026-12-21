@@ -29,30 +29,54 @@
 
 ### [开发与测试](development-skills/README.md)
 
+#### 语言与框架开发
+
 | 技能 | 用途 |
 |---|---|
-| [sw-claude-api](development-skills/sw-claude-api/SKILL.md) | 帮助程序接入和使用 Claude，处理接口调用与常见问题。 |
-| [sw-mcp-builder](development-skills/sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
-| [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
-| [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作是否正常，收集截图和错误信息。 |
-| [sw-live-cdp](development-skills/sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
-| [sw-performance-monitor](development-skills/sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，辅助性能分析。 |
-| [sw-web-design-review](development-skills/sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
-| [sw-code-review](development-skills/sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
-| [sw-security-review](development-skills/sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
-| [sw-dependency-audit](development-skills/sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
-| [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
-| [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
-| [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
 | [sw-c-development](development-skills/sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](development-skills/sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](development-skills/sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
 | [sw-java-development](development-skills/sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
 | [sw-javascript-development](development-skills/sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
-| [sw-javascript-testing](development-skills/sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
-| [sw-typescript-scaffolding](development-skills/sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
 | [sw-ruby-development](development-skills/sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
-| [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 帮助处理 Git 分支、提交、合并冲突和版本发布。 |
+| [sw-typescript-scaffolding](development-skills/sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
+| [sw-typescript-development](development-skills/sw-typescript-development/SKILL.md) | 开发、审查和调试 TypeScript 类型系统、模块和工程工具链。 |
+| [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+
+#### Web 与运行时
+
+| 技能 | 用途 |
+|---|---|
+| [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
+| [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
+| [sw-live-cdp](development-skills/sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
+
+#### 质量、测试与安全
+
+| 技能 | 用途 |
+|---|---|
+| [sw-web-design-review](development-skills/sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
+| [sw-code-review](development-skills/sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
+| [sw-security-review](development-skills/sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
+| [sw-dependency-audit](development-skills/sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
+| [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查真实结果的测试。 |
+| [sw-javascript-testing](development-skills/sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
+
+#### 调试、诊断与性能
+
+| 技能 | 用途 |
+|---|---|
+| [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
+| [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
+| [sw-performance-monitor](development-skills/sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，辅助性能分析。 |
+
+#### 开发工具与协作
+
+| 技能 | 用途 |
+|---|---|
+| [sw-claude-api](development-skills/sw-claude-api/SKILL.md) | 帮助程序接入和使用 Claude，处理接口调用与常见问题。 |
+| [sw-mcp-builder](development-skills/sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
+| [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
 
 ### [文档与办公文件](document-skills/README.md)
 
@@ -62,7 +86,7 @@
 | [sw-pdf](document-skills/sw-pdf/SKILL.md) | 读取和处理 PDF，提取文字、表格或填写表单。 |
 | [sw-pptx](document-skills/sw-pptx/SKILL.md) | 制作和修改幻灯片，调整版式、图片、图表和演讲备注。 |
 | [sw-xlsx](document-skills/sw-xlsx/SKILL.md) | 整理表格数据，处理公式、格式和图表。 |
-| [sw-document-to-markdown](document-skills/sw-document-to-markdown/SKILL.md) | 把文档、网页或图片内容转成 Markdown（.md）文本。 |
+| [sw-document-to-markdown](document-skills/sw-document-to-markdown/SKILL.md) | 把文档、网页或图片内容转成 Markdown。 |
 | [sw-diagram-source](document-skills/sw-diagram-source/SKILL.md) | 编写流程图、时序图、架构图等图形的代码。 |
 | [sw-processon](document-skills/sw-processon/SKILL.md) | 整理思维导图大纲，或通过 ProcessOn 生成图形。 |
 
@@ -95,10 +119,12 @@
 
 ## 如何使用
 
-点击分类标题，查看安装方法和使用示例。每个技能的详细用法见它的 SKILL.md。
+先在上面的分类和技能表中选择需要的 Skill，再进入分类 README 查看安装方法、详细说明和调用示例。每个 Skill 需要复制**整个技能目录**到使用工具支持的位置；Claude Code 用户通常放在 `%USERPROFILE%\.claude\skills\`。
+
+技能不会因为被复制就自动获得外部工具、网络、凭据或运行权限。具体依赖、授权和执行边界以各 Skill 的 `SKILL.md` 为准。
 
 ## 编写与参考
 
 - [技能编写指南](Skills编写指南.md)：新增或修改技能时参考。
 - 参考项目：[Anthropic Skills](https://github.com/anthropics/skills) / [Awesome Skills](https://awesomeskill.ai/)
-- 部分skill借鉴其技能设计与工作流程，结合实际使用场景持续整理与完善。
+- 部分 Skill 借鉴其技能设计与工作流程，结合实际使用场景持续整理与完善。
