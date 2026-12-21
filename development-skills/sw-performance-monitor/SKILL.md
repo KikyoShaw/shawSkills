@@ -36,7 +36,9 @@ description: >-
 - `start_monitor`：创建采集任务并返回 `runId`；
 - `get_monitor_status`：查询任务状态、最近采样和数据质量；
 - `stop_monitor`：按 `runId` 停止任务并保留部分结果；
-- `get_monitor_result`：读取完整统计并生成曲线或返回曲线产物。
+- `get_monitor_result`：读取完整统计和冻结的原始采样结果。
+
+采集完成后，使用随 Skill 提供的 `scripts/generate_report.py` 从冻结运行目录生成离线报告。该脚本只读取已保存文件，不访问进程、性能计数器、MCP 或网络。
 
 如果这些工具不存在、连接失败或返回的字段不满足本技能的指标合同，停止依赖该能力的执行，明确说明缺少的工具或字段。不要改用日志中的偶然数值冒充实时采样，也不要声称已经监控完成。
 
@@ -62,8 +64,9 @@ description: >-
 3. 调用 `start_monitor`，传入目标、时长、采样间隔、进程范围和指标列表。保存返回的 `runId`、实际配置和启动时间。
 4. 监控运行期间按合理间隔调用 `get_monitor_status`。向用户报告当前值、已运行时长、预计结束时间、有效采样数、缺失采样数和最近错误；不要把全部原始采样持续塞入对话上下文。
 5. 用户要求提前结束时调用 `stop_monitor`，并将结果标为部分时段结果，不能把提前停止写成正常完成。
-6. 任务完成后调用 `get_monitor_result`，确认结果包含实际时间范围、采样数量、缺失情况、指标单位、指标作用域和数据来源。
-7. 输出曲线产物及摘要。曲线不可用时交付可下载的原始 CSV/JSONL 和明确的生成失败原因，不伪造图片。
+6. 任务完成后调用 `get_monitor_result`，保存其原始样本和运行元数据到一个运行目录。
+7. 调用 `scripts/generate_report.py --run-dir <运行目录>` 生成 `report.html` 和 `report-summary.json`；检查生成摘要后再输出曲线和限制。
+8. 如果报告脚本失败，交付原始 CSV/JSONL 和准确的失败原因，不伪造图片或统计。
 
 采集任务的状态至少按 `running`、`completed`、`stopped`、`failed`、`target_exited`、`target_not_found` 区分。服务断开、指标暂不可用和目标程序退出不能统称为“完成”。
 
@@ -94,9 +97,15 @@ PID 不能单独作为进程身份，因为 PID 可能被重用。目标树的�
 - `0`、`null`、不支持、无权限、暂时不可用和采集失败必须区分；
 - 采集失败不能把上一轮值复制成当前成功值，除非结果明确标记为保持值或估算值。
 
-## 结果格式
+## 报告生成脚本
 
-先给出运行状态，再给出曲线和摘要。推荐输出：
+报告规则见 `references/report-schema.md`。使用 Python 3.9+ 从已保存的运行目录生成可复现的离线报告：
+
+```text
+python "<skill-root>\scripts\generate_report.py" --run-dir "<run-dir>"
+```
+
+脚本默认生成 `report.html` 和 `report-summary.json`，已有文件不会被覆盖；确认替换时显式传入 `--force`。它不重新采集、不调用 MCP、不启动或停止目标程序，不使用当前时间或随机数。所有数字都来自输入目录的冻结样本；缺失样本保留为空，不做插值。输出报告必须与原始 `samples.csv`、`config.json` 和 `summary.json` 一起交付。
 
 1. 目标程序、实际进程范围、运行时间、采样间隔和数据来源；
 2. 采样总数、有效数、缺失数和失败指标；
