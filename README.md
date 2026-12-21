@@ -35,6 +35,7 @@
 | [sw-mcp-builder](development-skills/sw-mcp-builder/SKILL.md) | 开发 MCP 工具，让 AI 能使用外部工具和服务。 |
 | [sw-web-artifacts-builder](development-skills/sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作是否正常，收集截图和错误信息。 |
+| [sw-live-cdp](development-skills/sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
 | [sw-youtube-downloader](development-skills/sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
