@@ -11,6 +11,7 @@
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
 | [sw-live-cdp](sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
+| [sw-imagegen](sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
 | [sw-youtube-downloader](sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
 | [sw-test-generation](sw-test-generation/SKILL.md) | 整理测试场景，补充能检查真实结果的测试。 |
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
@@ -34,6 +35,7 @@
 /sw-web-artifacts-builder 为资料页面添加搜索、筛选和详情弹窗，只写代码，先不运行。
 /sw-webapp-testing 检查已经运行的网页，看看搜索和翻页是否正常，保留截图与错误信息。
 /sw-live-cdp 列出当前可连接的浏览器页面，查看指定页面的 DOM 和截图，先不要操作页面。
+/sw-imagegen 生成一张网站主图，先整理提示词，不调用 API。
 /sw-youtube-downloader 把这个 YouTube 视频保存为最高不超过 720p 的 MP4，输出到 ./downloads。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
