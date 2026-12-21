@@ -40,6 +40,7 @@
 | [sw-web-design-review](development-skills/sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
 | [sw-code-review](development-skills/sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
 | [sw-security-review](development-skills/sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
+| [sw-dependency-audit](development-skills/sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
