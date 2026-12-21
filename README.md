@@ -37,7 +37,7 @@
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作是否正常，收集截图和错误信息。 |
 | [sw-live-cdp](development-skills/sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
 | [sw-imagegen](development-skills/sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
-| [sw-youtube-downloader](development-skills/sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
+| [sw-performance-monitor](development-skills/sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，辅助性能分析。 |
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
@@ -72,7 +72,8 @@
 | 技能 | 用途 |
 |---|---|
 | [sw-skill-creator](general-skills/sw-skill-creator/SKILL.md) | 创建和改进技能，按需检查效果或打包分享。 |
-| [sw-performance-monitor](general-skills/sw-performance-monitor/SKILL.md) | 通过本地监控工具采集 Windows 客户端 CPU、活动的专用工作集、提交大小和 GPU，并生成曲线摘要。 |
+| [sw-youtube-downloader](general-skills/sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
+| [sw-imagegen](general-skills/sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
 | [sw-discernment-nudge](general-skills/sw-discernment-nudge/SKILL.md) | 补充值得确认的问题，帮助检查建议是否可靠。 |
 
 ## 如何使用
