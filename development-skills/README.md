@@ -20,6 +20,7 @@
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+| [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
 
 ## 安装与使用
@@ -43,6 +44,7 @@
 /sw-code-review 审查当前改动，找出高置信的正确性问题和回归风险，先不要修改文件。
 /sw-security-review 审查当前改动中的认证、授权和敏感数据泄露风险，只做静态分析。
 /sw-dependency-audit 审查项目依赖、锁文件和许可证，只做静态分析，不升级依赖。
+/sw-c-development 审查这段 C 代码的内存所有权、指针边界和错误处理，只做静态分析。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。

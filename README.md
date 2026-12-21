@@ -44,7 +44,7 @@
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
-| [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+| [sw-c-development](development-skills/sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 帮助处理 Git 分支、提交、合并冲突和版本发布。 |
 
 ### [文档与办公文件](document-skills/README.md)
