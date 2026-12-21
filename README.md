@@ -41,6 +41,7 @@
 | [sw-ruby-development](development-skills/sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
 | [sw-typescript-scaffolding](development-skills/sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
 | [sw-typescript-development](development-skills/sw-typescript-development/SKILL.md) | 开发、审查和调试 TypeScript 类型系统、模块和工程工具链。 |
+| [sw-rust-development](development-skills/sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
 | [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 
 #### Web 与运行时

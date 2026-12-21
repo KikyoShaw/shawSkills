@@ -16,6 +16,7 @@
 | [sw-ruby-development](sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
 | [sw-typescript-scaffolding](sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
 | [sw-typescript-development](sw-typescript-development/SKILL.md) | 开发、审查和调试 TypeScript 类型系统、模块和工程工具链。 |
+| [sw-rust-development](sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 
 ### Web 与运行时
@@ -72,6 +73,7 @@
 /sw-javascript-development 分析这个 JavaScript 异步流程的事件循环、Promise 竞态和错误处理，只做静态分析。
 /sw-ruby-development 审查这段 Ruby 代码的 Enumerable、异常处理和资源生命周期，只做静态分析。
 /sw-typescript-scaffolding 规划一个 Node.js TypeScript API 的目录和工具链，先不创建文件。
+/sw-rust-development 分析这段 Rust 代码的 ownership、生命周期和错误传播，只做静态分析。
 /sw-typescript-development 解决这个 TypeScript 高级泛型和类型推断问题，先只做类型分析。
 
 # Web 与运行时
