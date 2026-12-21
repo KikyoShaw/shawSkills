@@ -13,6 +13,7 @@
 | [sw-live-cdp](sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
 | [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，并可从冻结结果生成可复现的曲线和摘要报告。 |
 | [sw-web-design-review](sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
+| [sw-code-review](sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
 | [sw-test-generation](sw-test-generation/SKILL.md) | 整理测试场景，补充能检查真实结果的测试。 |
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
@@ -37,6 +38,7 @@
 /sw-live-cdp 列出当前可连接的浏览器页面，查看指定页面的 DOM 和截图，先不要操作页面。
 /sw-performance-monitor 监控指定客户端的 CPU、内存和 GPU；采集完成后，用技能内的 `scripts/generate_report.py` 从冻结结果生成曲线。
 /sw-web-design-review 审查这个 Vue 页面是否有无障碍、响应式和交互规范问题。
+/sw-code-review 审查当前改动，找出高置信的正确性问题和回归风险，先不要修改文件。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
