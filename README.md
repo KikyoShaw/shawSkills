@@ -47,6 +47,10 @@
 | [sw-c-development](development-skills/sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](development-skills/sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](development-skills/sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
+| [sw-java-development](development-skills/sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
+| [sw-javascript-development](development-skills/sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
+| [sw-javascript-testing](development-skills/sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
+| [sw-typescript-scaffolding](development-skills/sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
 | [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 帮助处理 Git 分支、提交、合并冲突和版本发布。 |
 
 ### [文档与办公文件](document-skills/README.md)

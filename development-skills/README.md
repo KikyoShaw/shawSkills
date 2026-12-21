@@ -22,6 +22,10 @@
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 | [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
+| [sw-java-development](sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
+| [sw-javascript-development](sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
+| [sw-javascript-testing](sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
+| [sw-typescript-scaffolding](sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
 | [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-git-workflow](sw-git-workflow/SKILL.md) | 处理分支、提交、合并冲突和版本发布。 |
 
@@ -49,6 +53,10 @@
 /sw-c-development 审查这段 C 代码的内存所有权、指针边界和错误处理，只做静态分析。
 /sw-cpp-development 审查这段 C++ 代码的 RAII、所有权、移动语义和异常安全，只做静态分析。
 /sw-csharp-development 审查这段 C# 代码的空值、异步、异常和资源释放，只做静态分析。
+/sw-java-development 审查这段 Java 代码的 Stream、异常和并发问题，只做静态分析。
+/sw-javascript-development 分析这个 JavaScript 异步流程的事件循环、Promise 竞态和错误处理，只做静态分析。
+/sw-javascript-testing 为这个 Vitest 项目补异步、异常和组件测试，先只写测试。
+/sw-typescript-scaffolding 规划一个 Node.js TypeScript API 的目录和工具链，先不创建文件。
 /sw-test-generation 为这段代码补正常、边界和失败情况的测试，沿用现有框架，只写代码，先不运行。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
