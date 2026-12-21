@@ -72,6 +72,7 @@
 | 技能 | 用途 |
 |---|---|
 | [sw-skill-creator](general-skills/sw-skill-creator/SKILL.md) | 创建和改进技能，按需检查效果或打包分享。 |
+| [sw-performance-monitor](general-skills/sw-performance-monitor/SKILL.md) | 通过本地监控工具采集 Windows 客户端 CPU、活动的专用工作集、提交大小和 GPU，并生成曲线摘要。 |
 | [sw-discernment-nudge](general-skills/sw-discernment-nudge/SKILL.md) | 补充值得确认的问题，帮助检查建议是否可靠。 |
 
 ## 如何使用
