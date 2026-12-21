@@ -70,6 +70,12 @@
 | [sw-product-docs](writing-skills/sw-product-docs/SKILL.md) | 按产品、版本和模块整理需求、架构和交付文档。 |
 | [sw-technical-guide](writing-skills/sw-technical-guide/SKILL.md) | 编写技术教程、部署步骤和问题排查指南。 |
 
+### [产品与增长](product-growth-skills/README.md)
+
+| 技能 | 用途 |
+|---|---|
+| [sw-ab-testing](product-growth-skills/sw-ab-testing/SKILL.md) | 设计 A/B 测试、检查上线门禁并分析实验结果。 |
+
 ### [通用辅助](general-skills/README.md)
 
 | 技能 | 用途 |
