@@ -37,6 +37,7 @@
 | [sw-webapp-testing](development-skills/sw-webapp-testing/SKILL.md) | 检查网页操作是否正常，收集截图和错误信息。 |
 | [sw-live-cdp](development-skills/sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
 | [sw-performance-monitor](development-skills/sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，辅助性能分析。 |
+| [sw-web-design-review](development-skills/sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
 | [sw-test-generation](development-skills/sw-test-generation/SKILL.md) | 整理测试场景，补充能检查正常、边界和失败情况的测试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死或内存异常，整理线索和可能原因。 |
