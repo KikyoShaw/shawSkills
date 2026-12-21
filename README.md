@@ -51,6 +51,7 @@
 | [sw-javascript-development](development-skills/sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
 | [sw-javascript-testing](development-skills/sw-javascript-testing/SKILL.md) | 为 JavaScript/TypeScript 设计可靠测试，覆盖异步、组件、集成和 mock。 |
 | [sw-typescript-scaffolding](development-skills/sw-typescript-scaffolding/SKILL.md) | 规划 TypeScript 项目结构、类型配置、构建、lint 和测试工具链。 |
+| [sw-ruby-development](development-skills/sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
 | [sw-git-workflow](development-skills/sw-git-workflow/SKILL.md) | 帮助处理 Git 分支、提交、合并冲突和版本发布。 |
 
 ### [文档与办公文件](document-skills/README.md)
