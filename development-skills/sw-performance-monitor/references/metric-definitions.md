@@ -12,8 +12,14 @@
 | `gpuUtilizationPercent` | GPU 利用率 | `%` | 必须说明进程范围、系统范围或其他采集范围，不能省略作用域 |
 | `dedicatedGpuMemoryBytes` | 专用显存 | `bytes` | 必须说明是进程级、范围级还是系统级数据 |
 | `sharedGpuMemoryBytes` | 共享显存 | `bytes` | 必须说明是进程级、范围级还是系统级数据 |
+| `ioReadBytesPerSecond` | I/O 读取吞吐 | `bytes/s` | 进程或进程树累计读取字节数按实际采样间隔计算的速率，不等于物理磁盘唯一吞吐 |
+| `ioWriteBytesPerSecond` | I/O 写入吞吐 | `bytes/s` | 进程或进程树累计写入字节数按实际采样间隔计算的速率，不等于物理磁盘唯一吞吐 |
+| `ioReadOperationsPerSecond` | I/O 读取操作率 | `ops/s` | 进程或进程树累计读取操作数按实际采样间隔计算的速率 |
+| `ioWriteOperationsPerSecond` | I/O 写入操作率 | `ops/s` | 进程或进程树累计写入操作数按实际采样间隔计算的速率 |
 
 `activePrivateWorkingSetBytes` 和 `commitSizeBytes` 是两条独立指标。不能使用一个泛化的 `memoryBytes` 替代它们，也不能将 `WorkingSet64` 或 `PrivateMemorySize64` 未经验证地直接当作两个最终字段。采集器应固定实际 Windows API 或性能计数器，并在结果中返回 `source` 和 `sourceVersion`（若可获得）。
+
+I/O 指标来自进程累计计数器的差值。第一条样本没有上一条基线时为 `null`，计数器重置、PID/创建时间变化、权限不足或采集失败时也不得改写为 0。读取、写入、操作次数必须分开记录；进程树聚合标记为 `aggregation: sum`，不称作物理磁盘吞吐。
 
 ## 作用域
 

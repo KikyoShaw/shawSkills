@@ -56,9 +56,35 @@ METRICS = {
         "color": "#008300",
         "formatter": "bytes",
     },
+    "ioReadBytes": {
+        "source": "IoReadBytesPerSecond",
+        "label": "I/O 读取吞吐",
+        "unit": "bytes/s",
+        "color": "#8e44ad",
+        "formatter": "rate",
+    },
+    "ioWriteBytes": {
+        "source": "IoWriteBytesPerSecond",
+        "label": "I/O 写入吞吐",
+        "unit": "bytes/s",
+        "color": "#c0392b",
+        "formatter": "rate",
+    },
+    "ioReadOps": {
+        "source": "IoReadOperationsPerSecond",
+        "label": "I/O 读取操作率",
+        "unit": "ops/s",
+        "color": "#2980b9",
+        "formatter": "ops",
+    },
+    "ioWriteOps": {
+        "source": "IoWriteOperationsPerSecond",
+        "label": "I/O 写入操作率",
+        "unit": "ops/s",
+        "color": "#d35400",
+        "formatter": "ops",
+    },
 }
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="从冻结的性能监控运行目录生成自包含 HTML 曲线和 JSON 摘要。"
@@ -147,9 +173,7 @@ def load_rows(samples_path: Path) -> list[dict[str, Any]]:
 
     with handle:
         reader = csv.DictReader(handle)
-        required = {"TimestampUtc", "ProcessCount"} | {
-            metric["source"] for metric in METRICS.values()
-        }
+        required = {"TimestampUtc", "ProcessCount"}
         missing = sorted(required - set(reader.fieldnames or []))
         if missing:
             raise ValueError(f"samples.csv 缺少字段：{', '.join(missing)}")
@@ -304,6 +328,8 @@ def build_html(rows: list[dict[str, Any]], analysis: dict[str, Any]) -> str:
         ("memory", "内存", "活动的专用工作集与提交大小", "bytes"),
         ("gpu", "GPU Engine 利用率", "采集器提供的 GPU Engine 聚合口径", "%"),
         ("vram", "显存", "专用显存与共享显存", "bytes"),
+        ("ioBytes", "I/O 吞吐", "进程树读写吞吐", "rate"),
+        ("ioOps", "I/O 操作率", "进程树读写操作率", "ops"),
     ]
     specs_json = js_json(specs)
     return f'''<!doctype html>
@@ -321,14 +347,16 @@ def build_html(rows: list[dict[str, Any]], analysis: dict[str, Any]) -> str:
 <footer>原始数据：samples.csv · 统计摘要：report-summary.json · 本报告由 Skill 内离线脚本生成。</footer>
 </main><script>
 const DATA={rows_json};const ANALYSIS={analysis_json};const SPECS={specs_json};
-const COLORS={{cpu:'#2a78d6',workingSet:'#1baf7a',commit:'#eda100',gpu:'#e34948',dedicated:'#4a3aa7',shared:'#008300'}};
-function bytes(v){{if(v==null||!Number.isFinite(v))return'无数据';const u=['B','KiB','MiB','GiB','TiB'];let n=v,i=0;while(Math.abs(n)>=1024&&i<u.length-1){{n/=1024;i++}}return`${{n.toFixed(i?2:0)}} ${{u[i]}}`}}
-function pct(v){{return v==null?'无数据':`${{v.toFixed(2)}}%`}}function date(ms){{return new Date(ms).toLocaleString('zh-CN',{{hour12:false}})}}function esc(v){{return String(v).replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]))}}function stats(k){{return ANALYSIS.metrics[k]||{{}}}}
-const entries=[['workingSet','活动专用工作集',bytes],['commit','提交大小',bytes],['cpu','CPU 平均',pct],['gpu','GPU Engine 平均',pct],['dedicated','专用显存平均',bytes],['shared','共享显存平均',bytes]];
+const COLORS={{cpu:'#2a78d6',workingSet:'#1baf7a',commit:'#eda100',gpu:'#e34948',dedicated:'#4a3aa7',shared:'#008300',ioReadBytes:'#8e44ad',ioWriteBytes:'#c0392b',ioReadOps:'#2980b9',ioWriteOps:'#d35400'}};
+function bytes(v){{if(v==null||!Number.isFinite(v))return'-';const u=['B','KiB','MiB','GiB','TiB'];let n=v,i=0;while(Math.abs(n)>=1024&&i<u.length-1){{n/=1024;i++}}return`${{n.toFixed(i?2:0)}} ${{u[i]}}`}}
+function rate(v){{if(v==null||!Number.isFinite(v))return'-';const u=['B/s','KiB/s','MiB/s','GiB/s'];let n=v,i=0;while(Math.abs(n)>=1024&&i<u.length-1){{n/=1024;i++}}return`${{n.toFixed(i?2:0)}} ${{u[i]}}`}}
+function ops(v){{return v==null||!Number.isFinite(v)?'-':`${{v.toFixed(2)}} ops/s`}}
+function pct(v){{return v==null||v===0?'-':`${{v.toFixed(2)}}%`}}function date(ms){{return new Date(ms).toLocaleString('zh-CN',{{hour12:false}})}}function esc(v){{return String(v).replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]))}}function stats(k){{return ANALYSIS.metrics[k]||{{}}}}function formatMetric(key,v){{if(key==='cpu'||key==='gpu')return pct(v);if(key==='ioReadBytes'||key==='ioWriteBytes')return rate(v);if(key==='ioReadOps'||key==='ioWriteOps')return ops(v);return bytes(v)}}
+const entries=[['workingSet','活动专用工作集',bytes],['commit','提交大小',bytes],['cpu','CPU',pct],['gpu','GPU Engine',pct],['dedicated','专用显存',bytes],['shared','共享显存',bytes],['ioReadBytes','I/O 读取吞吐',rate],['ioWriteBytes','I/O 写入吞吐',rate],['ioReadOps','I/O 读取操作率',ops],['ioWriteOps','I/O 写入操作率',ops]];
 document.getElementById('kpis').innerHTML=entries.map(([k,l,f])=>{{const s=stats(k);return`<div class="kpi"><div class="sub">${{l}}</div><div class="kpi-value">${{s.average==null?'无数据':f(s.average)}}</div><div class="kpi-delta">峰值 ${{s.max==null?'无数据':f(s.max)}}</div></div>`}}).join('');
-const chartDefs=[{{title:'CPU 使用率',sub:'整机逻辑处理器归一化',series:[['cpu','CPU 使用率',COLORS.cpu],]}},{{title:'内存',sub:'活动的专用工作集与提交大小',series:[['workingSet','活动的专用工作集',COLORS.workingSet],['commit','提交大小',COLORS.commit],]}},{{title:'GPU Engine 利用率',sub:'采集器提供的 GPU Engine 聚合口径',series:[['gpu','GPU Engine 利用率合计',COLORS.gpu],]}},{{title:'显存',sub:'专用显存与共享显存',series:[['dedicated','专用显存',COLORS.dedicated],['shared','共享显存',COLORS.shared],]}}];
-function renderChart(def){{const w=1000,h=260,m={{l:58,r:18,t:16,b:34}},pw=w-m.l-m.r,ph=h-m.t-m.b;const vals=def.series.flatMap(s=>DATA.map(r=>r[s[0]]).filter(v=>v!=null&&Number.isFinite(v)));let max=Math.max(...vals,1),min=Math.min(...vals,0);if(min>0)min=0;if(max===min)max=min+1;const x=i=>m.l+(DATA.length<=1?0:i/(DATA.length-1)*pw),y=v=>m.t+(1-(v-min)/(max-min))*ph;const fmt=def.title==='CPU 使用率'||def.title.startsWith('GPU')?pct:bytes;const ticks=Array.from({{length:5}},(_,i)=>min+(max-min)*i/4);const yt=ticks.map(v=>`<line class="grid" x1="${{m.l}}" x2="${{w-m.r}}" y1="${{y(v)}}" y2="${{y(v)}}"></line><text class="axis-text" x="${{m.l-9}}" y="${{y(v)+4}}" text-anchor="end">${{esc(fmt(v))}}</text>`).join('');const xt=[0,Math.floor((DATA.length-1)/2),Math.max(DATA.length-1,0)].filter((v,i,a)=>a.indexOf(v)===i).map(i=>`<text class="axis-text" x="${{x(i)}}" y="${{h-9}}" text-anchor="${{i===0?'start':i===DATA.length-1?'end':'middle'}}">${{esc(date(DATA[i]?.timestampMs||0))}}</text>`).join('');const paths=def.series.map(s=>{{let d='',open=false;DATA.forEach((r,i)=>{{if(r[s[0]]==null||!Number.isFinite(r[s[0]])){{open=false;return}}d+=`${{open?'L':'M'}} ${{x(i)}} ${{y(r[s[0]])}} `;open=true}});return`<path class="line" stroke="${{s[2]}}" d="${{d}}"></path>`}}).join('');const card=document.createElement('article');card.className='card';card.innerHTML=`<h2>${{def.title}}</h2><div class="sub">${{def.sub}}</div><div class="legend">${{def.series.map(s=>`<span><i style="background:${{s[2]}}"></i>${{s[1]}}</span>`).join('')}}</div><div class="plot"><svg viewBox="0 0 ${{w}} ${{h}}" role="img" aria-label="${{def.title}} 曲线"><g>${{yt}}<line class="axis" x1="${{m.l}}" x2="${{w-m.r}}" y1="${{h-m.b}}" y2="${{h-m.b}}"></line>${{xt}}${{paths}}<line class="cross" x1="0" x2="0" y1="${{m.t}}" y2="${{h-m.b}}"></line><rect class="hit" x="${{m.l}}" y="${{m.t}}" width="${{pw}}" height="${{ph}}"></rect></g></svg><div class="tooltip"></div></div>`;const svg=card.querySelector('svg'),hit=card.querySelector('.hit'),cross=card.querySelector('.cross'),tip=card.querySelector('.tooltip');hit.addEventListener('mousemove',e=>{{const rect=svg.getBoundingClientRect(),lx=(e.clientX-rect.left)/rect.width*w,i=Math.max(0,Math.min(DATA.length-1,Math.round((lx-m.l)/pw*(DATA.length-1)))),r=DATA[i],xx=x(i);cross.setAttribute('x1',xx);cross.setAttribute('x2',xx);cross.style.opacity='1';tip.innerHTML=`<strong>${{esc(date(r.timestampMs))}}</strong>`+def.series.map(s=>`<div class="tooltip-row"><span class="tooltip-key">${{esc(s[1])}}</span><span>${{esc(r[s[0]]==null?'无数据':(s[0]==='cpu'||s[0]==='gpu'?pct(r[s[0]]):bytes(r[s[0]])))}}</span></div>`).join('');tip.style.opacity='1';tip.style.left=`${{Math.min(78,Math.max(4,xx/w*100))}}%`;tip.style.top='35%'}});hit.addEventListener('mouseleave',()=>{{cross.style.opacity='0';tip.style.opacity='0'}});document.getElementById('charts').appendChild(card)}}
-chartDefs.forEach(renderChart);const cols=[['timestamp','时间'],['processCount','进程数'],['cpu','CPU %'],['workingSet','活动专用工作集'],['commit','提交大小'],['gpu','GPU Engine %'],['dedicated','专用显存'],['shared','共享显存']];document.getElementById('data-table').innerHTML='<thead><tr>'+cols.map(c=>`<th>${{c[1]}}</th>`).join('')+'</tr></thead><tbody>'+DATA.map(r=>'<tr>'+cols.map(([k])=>`<td>${{k==='timestamp'?esc(date(r.timestampMs)):k==='processCount'?r[k]:r[k]==null?'—':(k==='cpu'||k==='gpu'?pct(r[k]):bytes(r[k]))}}</td>`).join('')+'</tr>').join('')+'</tbody>';
+const chartDefs=[{{title:'CPU 使用率',sub:'整机逻辑处理器归一化',series:[['cpu','CPU 使用率',COLORS.cpu],]}},{{title:'内存',sub:'活动的专用工作集与提交大小',series:[['workingSet','活动的专用工作集',COLORS.workingSet],['commit','提交大小',COLORS.commit],]}},{{title:'GPU Engine 利用率',sub:'采集器提供的 GPU Engine 聚合口径',series:[['gpu','GPU Engine 利用率合计',COLORS.gpu],]}},{{title:'显存',sub:'专用显存与共享显存',series:[['dedicated','专用显存',COLORS.dedicated],['shared','共享显存',COLORS.shared],]}},{{title:'I/O 吞吐',sub:'进程树读写吞吐',series:[['ioReadBytes','读取吞吐',COLORS.ioReadBytes],['ioWriteBytes','写入吞吐',COLORS.ioWriteBytes],]}},{{title:'I/O 操作率',sub:'进程树读写操作率',series:[['ioReadOps','读取操作率',COLORS.ioReadOps],['ioWriteOps','写入操作率',COLORS.ioWriteOps],]}}];
+function renderChart(def){{const w=1000,h=260,m={{l:58,r:18,t:16,b:34}},pw=w-m.l-m.r,ph=h-m.t-m.b;const vals=def.series.flatMap(s=>DATA.map(r=>r[s[0]]).filter(v=>v!=null&&Number.isFinite(v)));let max=Math.max(...vals,1),min=Math.min(...vals,0);if(min>0)min=0;if(max===min)max=min+1;const x=i=>m.l+(DATA.length<=1?0:i/(DATA.length-1)*pw),y=v=>m.t+(1-(v-min)/(max-min))*ph;const fmt=def.title==='CPU 使用率'||def.title.startsWith('GPU')?pct:def.title==='I/O 吞吐'?rate:def.title==='I/O 操作率'?ops:bytes;const ticks=Array.from({{length:5}},(_,i)=>min+(max-min)*i/4);const yt=ticks.map(v=>`<line class="grid" x1="${{m.l}}" x2="${{w-m.r}}" y1="${{y(v)}}" y2="${{y(v)}}"></line><text class="axis-text" x="${{m.l-9}}" y="${{y(v)+4}}" text-anchor="end">${{esc(fmt(v))}}</text>`).join('');const xt=[0,Math.floor((DATA.length-1)/2),Math.max(DATA.length-1,0)].filter((v,i,a)=>a.indexOf(v)===i).map(i=>`<text class="axis-text" x="${{x(i)}}" y="${{h-9}}" text-anchor="${{i===0?'start':i===DATA.length-1?'end':'middle'}}">${{esc(date(DATA[i]?.timestampMs||0))}}</text>`).join('');const paths=def.series.map(s=>{{let d='',open=false;DATA.forEach((r,i)=>{{if(r[s[0]]==null||!Number.isFinite(r[s[0]])){{open=false;return}}d+=`${{open?'L':'M'}} ${{x(i)}} ${{y(r[s[0]])}} `;open=true}});return`<path class="line" stroke="${{s[2]}}" d="${{d}}"></path>`}}).join('');const card=document.createElement('article');card.className='card';card.innerHTML=`<h2>${{def.title}}</h2><div class="sub">${{def.sub}}</div><div class="legend">${{def.series.map(s=>`<span><i style="background:${{s[2]}}"></i>${{s[1]}}</span>`).join('')}}</div><div class="plot"><svg viewBox="0 0 ${{w}} ${{h}}" role="img" aria-label="${{def.title}} 曲线"><g>${{yt}}<line class="axis" x1="${{m.l}}" x2="${{w-m.r}}" y1="${{h-m.b}}" y2="${{h-m.b}}"></line>${{xt}}${{paths}}<line class="cross" x1="0" x2="0" y1="${{m.t}}" y2="${{h-m.b}}"></line><rect class="hit" x="${{m.l}}" y="${{m.t}}" width="${{pw}}" height="${{ph}}"></rect></g></svg><div class="tooltip"></div></div>`;const svg=card.querySelector('svg'),hit=card.querySelector('.hit'),cross=card.querySelector('.cross'),tip=card.querySelector('.tooltip');hit.addEventListener('mousemove',e=>{{const rect=svg.getBoundingClientRect(),lx=(e.clientX-rect.left)/rect.width*w,i=Math.max(0,Math.min(DATA.length-1,Math.round((lx-m.l)/pw*(DATA.length-1)))),r=DATA[i],xx=x(i);cross.setAttribute('x1',xx);cross.setAttribute('x2',xx);cross.style.opacity='1';tip.innerHTML=`<strong>${{esc(date(r.timestampMs))}}</strong>`+def.series.map(s=>`<div class="tooltip-row"><span class="tooltip-key">${{esc(s[1])}}</span><span>${{esc(formatMetric(s[0],r[s[0]]))}}</span></div>`).join('');tip.style.opacity='1';tip.style.left=`${{Math.min(78,Math.max(4,xx/w*100))}}%`;tip.style.top='35%'}});hit.addEventListener('mouseleave',()=>{{cross.style.opacity='0';tip.style.opacity='0'}});document.getElementById('charts').appendChild(card)}}
+chartDefs.forEach(renderChart);const cols=[['timestamp','时间'],['processCount','进程数'],['cpu','CPU %'],['workingSet','活动专用工作集'],['commit','提交大小'],['gpu','GPU Engine %'],['dedicated','专用显存'],['shared','共享显存'],['ioReadBytes','I/O 读吞吐'],['ioWriteBytes','I/O 写吞吐'],['ioReadOps','I/O 读操作率'],['ioWriteOps','I/O 写操作率']];document.getElementById('data-table').innerHTML='<thead><tr>'+cols.map(c=>`<th>${{c[1]}}</th>`).join('')+'</tr></thead><tbody>'+DATA.map(r=>'<tr>'+cols.map(([k])=>`<td>${{k==='timestamp'?esc(date(r.timestampMs)):k==='processCount'?r[k]:formatMetric(k,r[k])}}</td>`).join('')+'</tr>').join('')+'</tbody>';
 </script></body></html>'''
 
 
