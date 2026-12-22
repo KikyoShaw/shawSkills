@@ -46,6 +46,7 @@
 |---|---|
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
+| [sw-network-analysis](sw-network-analysis/SKILL.md) | 使用 Wireshark/tshark 进行抓包、协议分析、网络排障和授权安全调查。 |
 | [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存、GPU、显存和进程 I/O 指标，并可从冻结结果生成可复现的总体曲线和进程明细报告。 |
 
 ### 开发工具与协作
@@ -92,6 +93,7 @@
 
 # 调试、诊断与性能
 /sw-performance-monitor 监控指定客户端的 CPU、内存和 GPU；采集完成后，用技能内的 `scripts/generate_report.py` 从冻结结果生成曲线。
+/sw-network-analysis 分析这份 PCAP 的 DNS、TCP 重传和连接失败，先不进行实时抓包。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
 

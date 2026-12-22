@@ -71,6 +71,7 @@
 |---|---|
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
+| [sw-network-analysis](development-skills/sw-network-analysis/SKILL.md) | 使用 Wireshark/tshark 进行抓包、协议分析、网络排障和授权安全调查。 |
 | [sw-performance-monitor](development-skills/sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，辅助性能分析。 |
 
 #### 开发工具与协作
