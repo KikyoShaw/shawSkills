@@ -11,6 +11,7 @@
 | [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
+| [sw-dotnet-reverse-analysis](sw-dotnet-reverse-analysis/SKILL.md) | 分析授权的 .NET/C# 二进制，涵盖反编译、脱混淆、动态调试和 IL 修改。 |
 | [sw-java-development](sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
 | [sw-javascript-development](sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
 | [sw-ruby-development](sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
@@ -68,8 +69,8 @@
 ```text
 # 语言与框架开发
 /sw-c-development 审查这段 C 代码的内存所有权、指针边界和错误处理，只做静态分析。
-/sw-cpp-development 审查这段 C++ 代码的 RAII、所有权、移动语义和异常安全，只做静态分析。
 /sw-csharp-development 审查这段 C# 代码的空值、异步、异常和资源释放，只做静态分析。
+/sw-dotnet-reverse-analysis 分析这个授权的 .NET DLL，先识别托管身份和混淆器，不覆盖原始样本。
 /sw-java-development 审查这段 Java 代码的 Stream、异常和并发问题，只做静态分析。
 /sw-javascript-development 分析这个 JavaScript 异步流程的事件循环、Promise 竞态和错误处理，只做静态分析。
 /sw-ruby-development 审查这段 Ruby 代码的 Enumerable、异常处理和资源生命周期，只做静态分析。

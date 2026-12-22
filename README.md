@@ -36,6 +36,7 @@
 | [sw-c-development](development-skills/sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](development-skills/sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](development-skills/sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
+| [sw-dotnet-reverse-analysis](development-skills/sw-dotnet-reverse-analysis/SKILL.md) | 分析授权的 .NET/C# 二进制，涵盖反编译、脱混淆、动态调试和 IL 修改。 |
 | [sw-java-development](development-skills/sw-java-development/SKILL.md) | 开发、审查和调试 Java/JVM，关注现代语法、并发、Spring 和性能。 |
 | [sw-javascript-development](development-skills/sw-javascript-development/SKILL.md) | 开发、审查和调试现代 JavaScript，关注异步、事件循环和运行时兼容性。 |
 | [sw-ruby-development](development-skills/sw-ruby-development/SKILL.md) | 开发、审查和调试 Ruby，关注惯用写法、Rails、Gem、测试和性能。 |
