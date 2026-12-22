@@ -124,6 +124,8 @@
 | 技能 | 用途 |
 |---|---|
 | [sw-ab-testing](product-growth-skills/sw-ab-testing/SKILL.md) | 设计 A/B 测试、检查上线门禁并分析实验结果。 |
+| [sw-statistical-power](product-growth-skills/sw-statistical-power/SKILL.md) | 实验前规划样本量、MDE、统计功效、精度、分配和复杂设计可行性。 |
+| [sw-statistical-analysis](product-growth-skills/sw-statistical-analysis/SKILL.md) | 数据锁定后执行正式、期中或探索性统计分析，报告效应量、区间、诊断和结论边界。 |
 
 ### [通用辅助](general-skills/README.md)
 
