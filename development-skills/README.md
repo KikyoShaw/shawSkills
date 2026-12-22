@@ -58,6 +58,7 @@
 
 | 技能 | 用途 |
 |---|---|
+| [sw-interactive-debugging](sw-interactive-debugging/SKILL.md) | 使用 DAP 进行断点、单步、变量、调用栈和表达式调试。 |
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
 | [sw-network-analysis](sw-network-analysis/SKILL.md) | 使用 Wireshark/tshark 进行抓包、协议分析、网络排障和授权安全调查。 |
@@ -108,6 +109,7 @@
 # 调试、诊断与性能
 /sw-performance-monitor 监控指定客户端的 CPU、内存和 GPU；采集完成后，用技能内的 `scripts/generate_report.py` 从冻结结果生成曲线。
 /sw-network-analysis 分析这份 PCAP 的 DNS、TCP 重传和连接失败，先不进行实时抓包。
+/sw-interactive-debugging 在指定函数设置条件断点，查看变量和调用栈，先不终止目标进程。
 /sw-debugging 分析这段代码和现有日志中的异常，区分已确认原因与待验证线索，先不运行程序。
 /sw-dump-analysis 分析这份程序诊断文件或已有报告，列出线索、可能原因和还缺的信息。
 

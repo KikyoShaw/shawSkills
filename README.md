@@ -82,6 +82,7 @@
 
 | 技能 | 用途 |
 |---|---|
+| [sw-interactive-debugging](development-skills/sw-interactive-debugging/SKILL.md) | 使用 DAP 进行断点、单步、变量、调用栈和表达式调试。 |
 | [sw-debugging](development-skills/sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](development-skills/sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
 | [sw-network-analysis](development-skills/sw-network-analysis/SKILL.md) | 使用 Wireshark/tshark 进行抓包、协议分析、网络排障和授权安全调查。 |
