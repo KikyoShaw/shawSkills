@@ -46,6 +46,11 @@
 | [sw-rust-development](development-skills/sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
 | [sw-scala-development](development-skills/sw-scala-development/SKILL.md) | 开发、审查和调试 Scala，关注函数式编程、并发、分布式和 Spark。 |
 | [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
+| [sw-python-development](development-skills/sw-python-development/SKILL.md) | 开发、审查和调试 Python，关注类型、异步、工具链和生产实践。 |
+| [sw-python-scaffolding](development-skills/sw-python-scaffolding/SKILL.md) | 规划 Python 服务、类库、CLI 和脚本的项目骨架与工具链。 |
+| [sw-python-packaging](development-skills/sw-python-packaging/SKILL.md) | 组织、构建和发布 Python 包、CLI 与发行物。 |
+| [sw-fastapi-development](development-skills/sw-fastapi-development/SKILL.md) | 开发、审查和测试 FastAPI 后端，关注异步、Pydantic、数据库和认证。 |
+| [sw-python-performance](development-skills/sw-python-performance/SKILL.md) | 定位和优化 Python 的 CPU、内存、I/O、数据库和数据处理瓶颈。 |
 
 #### Web 与运行时
 

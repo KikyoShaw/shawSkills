@@ -8,6 +8,11 @@
 
 | 技能 | 用途 |
 |---|---|
+| [sw-python-development](sw-python-development/SKILL.md) | 开发、审查和调试 Python，关注类型、异步、工具链和生产实践。 |
+| [sw-python-scaffolding](sw-python-scaffolding/SKILL.md) | 规划 Python 服务、类库、CLI 和脚本的项目骨架与工具链。 |
+| [sw-python-packaging](sw-python-packaging/SKILL.md) | 组织、构建和发布 Python 包、CLI 与发行物。 |
+| [sw-fastapi-development](sw-fastapi-development/SKILL.md) | 开发、审查和测试 FastAPI 后端，关注异步、Pydantic、数据库和认证。 |
+| [sw-python-performance](sw-python-performance/SKILL.md) | 定位和优化 Python 的 CPU、内存、I/O、数据库和数据处理瓶颈。 |
 | [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
