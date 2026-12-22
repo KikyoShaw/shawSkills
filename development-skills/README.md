@@ -13,6 +13,9 @@
 | [sw-python-packaging](sw-python-packaging/SKILL.md) | 组织、构建和发布 Python 包、CLI 与发行物。 |
 | [sw-fastapi-development](sw-fastapi-development/SKILL.md) | 开发、审查和测试 FastAPI 后端，关注异步、Pydantic、数据库和认证。 |
 | [sw-python-performance](sw-python-performance/SKILL.md) | 定位和优化 Python 的 CPU、内存、I/O、数据库和数据处理瓶颈。 |
+| [sw-go-development](sw-go-development/SKILL.md) | 开发、审查和调试 Go，关注并发、服务、测试、性能和生产可靠性。 |
+| [sw-go-browser-automation](sw-go-browser-automation/SKILL.md) | 使用 Go、Playwright、go-rod 和 CDP 进行浏览器自动化。 |
+| [sw-go-rust-reverse](sw-go-rust-reverse/SKILL.md) | 分析授权的 stripped Go/Rust 二进制，恢复运行时元数据和函数线索。 |
 | [sw-c-development](sw-c-development/SKILL.md) | 开发、审查和调试 C 语言代码，关注内存、指针、系统调用和并发。 |
 | [sw-cpp-development](sw-cpp-development/SKILL.md) | 开发、审查和调试现代 C++，关注 RAII、智能指针、模板、并发和性能。 |
 | [sw-csharp-development](sw-csharp-development/SKILL.md) | 开发、审查和调试现代 C#/.NET，关注异步、异常、测试和性能。 |
@@ -34,6 +37,7 @@
 | [sw-web-artifacts-builder](sw-web-artifacts-builder/SKILL.md) | 制作带搜索、筛选等功能的网页，按需打包成单个 HTML 文件。 |
 | [sw-webapp-testing](sw-webapp-testing/SKILL.md) | 检查网页操作，收集截图和错误信息。 |
 | [sw-live-cdp](sw-live-cdp/SKILL.md) | 连接已运行浏览器的 CDP，查看页面状态并执行实时页面操作。 |
+| [sw-go-browser-automation](sw-go-browser-automation/SKILL.md) | 使用 Go、Playwright、go-rod 和 CDP 进行浏览器自动化。 |
 
 ### 质量、测试与安全
 

@@ -51,6 +51,9 @@
 | [sw-python-packaging](development-skills/sw-python-packaging/SKILL.md) | 组织、构建和发布 Python 包、CLI 与发行物。 |
 | [sw-fastapi-development](development-skills/sw-fastapi-development/SKILL.md) | 开发、审查和测试 FastAPI 后端，关注异步、Pydantic、数据库和认证。 |
 | [sw-python-performance](development-skills/sw-python-performance/SKILL.md) | 定位和优化 Python 的 CPU、内存、I/O、数据库和数据处理瓶颈。 |
+| [sw-go-development](development-skills/sw-go-development/SKILL.md) | 开发、审查和调试 Go，关注并发、服务、测试、性能和生产可靠性。 |
+| [sw-go-browser-automation](development-skills/sw-go-browser-automation/SKILL.md) | 使用 Go、Playwright、go-rod 和 CDP 进行浏览器自动化。 |
+| [sw-go-rust-reverse](development-skills/sw-go-rust-reverse/SKILL.md) | 分析授权的 stripped Go/Rust 二进制，恢复运行时元数据和函数线索。 |
 
 #### Web 与运行时
 
