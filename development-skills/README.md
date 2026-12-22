@@ -46,7 +46,7 @@
 |---|---|
 | [sw-debugging](sw-debugging/SKILL.md) | 分析程序问题，按需要用断点观察运行过程。 |
 | [sw-dump-analysis](sw-dump-analysis/SKILL.md) | 分析程序崩溃、卡死和内存异常的线索。 |
-| [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存和 GPU 指标，并可从冻结结果生成可复现的曲线和摘要报告。 |
+| [sw-performance-monitor](sw-performance-monitor/SKILL.md) | 采集 Windows 客户端 CPU、内存、GPU、显存和进程 I/O 指标，并可从冻结结果生成可复现的总体曲线和进程明细报告。 |
 
 ### 开发工具与协作
 
