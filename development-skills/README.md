@@ -19,6 +19,7 @@
 | [sw-typescript-development](sw-typescript-development/SKILL.md) | 开发、审查和调试 TypeScript 类型系统、模块和工程工具链。 |
 | [sw-kotlin-development](sw-kotlin-development/SKILL.md) | 开发、审查和调试 Kotlin，关注语言、Coroutines、Flow 和协程测试。 |
 | [sw-rust-development](sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
+| [sw-scala-development](sw-scala-development/SKILL.md) | 开发、审查和调试 Scala，关注函数式编程、并发、分布式和 Spark。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 
 ### Web 与运行时
