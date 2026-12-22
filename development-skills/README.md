@@ -28,6 +28,10 @@
 | [sw-kotlin-development](sw-kotlin-development/SKILL.md) | 开发、审查和调试 Kotlin，关注语言、Coroutines、Flow 和协程测试。 |
 | [sw-rust-development](sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
 | [sw-scala-development](sw-scala-development/SKILL.md) | 开发、审查和调试 Scala，关注函数式编程、并发、分布式和 Spark。 |
+| [sw-swift-development](sw-swift-development/SKILL.md) | 开发、审查和调试 Swift，关注 Optional、Concurrency、Sendable 和资源生命周期。 |
+| [sw-swiftui-development](sw-swiftui-development/SKILL.md) | 编写、审查和重构 SwiftUI，关注状态流、导航、异步状态和视图组合。 |
+| [sw-swiftui-performance](sw-swiftui-performance/SKILL.md) | 审计 SwiftUI 的 CPU、掉帧、内存、重组和布局性能。 |
+| [sw-swiftui-liquid-glass](sw-swiftui-liquid-glass/SKILL.md) | 实现或审查 SwiftUI Liquid Glass API、可用性和旧系统回退。 |
 | [sw-aspnet-core](sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 
 ### Web 与运行时

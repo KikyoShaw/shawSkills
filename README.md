@@ -45,6 +45,10 @@
 | [sw-kotlin-development](development-skills/sw-kotlin-development/SKILL.md) | 开发、审查和调试 Kotlin，关注语言、Coroutines、Flow 和协程测试。 |
 | [sw-rust-development](development-skills/sw-rust-development/SKILL.md) | 开发、审查和调试 Rust，关注所有权、异步、类型系统、FFI 和性能。 |
 | [sw-scala-development](development-skills/sw-scala-development/SKILL.md) | 开发、审查和调试 Scala，关注函数式编程、并发、分布式和 Spark。 |
+| [sw-swift-development](development-skills/sw-swift-development/SKILL.md) | 开发、审查和调试 Swift，关注 Optional、Concurrency、Sendable 和资源生命周期。 |
+| [sw-swiftui-development](development-skills/sw-swiftui-development/SKILL.md) | 编写、审查和重构 SwiftUI，关注状态流、导航、异步状态和视图组合。 |
+| [sw-swiftui-performance](development-skills/sw-swiftui-performance/SKILL.md) | 审计 SwiftUI 的 CPU、掉帧、内存、重组和布局性能。 |
+| [sw-swiftui-liquid-glass](development-skills/sw-swiftui-liquid-glass/SKILL.md) | 实现或审查 SwiftUI Liquid Glass API、可用性和旧系统回退。 |
 | [sw-aspnet-core](development-skills/sw-aspnet-core/SKILL.md) | 开发和维护 ASP.NET Core 网站与接口服务。 |
 | [sw-python-development](development-skills/sw-python-development/SKILL.md) | 开发、审查和调试 Python，关注类型、异步、工具链和生产实践。 |
 | [sw-python-scaffolding](development-skills/sw-python-scaffolding/SKILL.md) | 规划 Python 服务、类库、CLI 和脚本的项目骨架与工具链。 |
