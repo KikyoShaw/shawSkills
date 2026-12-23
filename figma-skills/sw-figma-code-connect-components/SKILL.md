@@ -110,4 +110,3 @@ description: >-
 
 许可见 [LICENSE.txt](LICENSE.txt)，适用 Figma Developer Terms of Service 及其中相关 Beta 条款。
 
-<!-- 维护标记：2026-12-17，更新映射能力、授权沿用、标签与超时对账流程。 -->

@@ -133,4 +133,4 @@ https://figma.com/files/team/<teamId>/project/<projectId>
 
 **预期输出**：复用已知回执或只读确认是否存在目标文件。能够确认时续接该文件；无法确认且无检索工具时说明结果未知和确认位置，不直接再建一个同名文件。
 
-材料条款见 [LICENSE.txt](LICENSE.txt)：Figma Developer Terms，Beta。维护标记：更新计划解析、项目位置、编辑器范围、会话及失败续接说明。
+材料条款见 [LICENSE.txt](LICENSE.txt)：Figma Developer Terms，Beta。

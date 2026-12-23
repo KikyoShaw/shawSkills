@@ -85,4 +85,4 @@ description: >-
 
 **输出形态**：先确认容器仍存在、归属正确及文字的真实状态，再续接缺少的文字调整；返回实际创建或修改的 ID，说明成功阶段保留以及剩余视觉核对状态。不会因一个错误重建或清空整页。
 
-材料条款见 [LICENSE.txt](LICENSE.txt)：Figma Developer Terms，Beta。维护标记：更新工具契约、会话、资源处理、API 边界及失败续接说明。
+材料条款见 [LICENSE.txt](LICENSE.txt)：Figma Developer Terms，Beta。

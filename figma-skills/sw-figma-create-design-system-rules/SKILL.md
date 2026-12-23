@@ -131,4 +131,3 @@ description: >-
 
 许可见 [LICENSE.txt](LICENSE.txt)，适用 Figma Developer Terms of Service 及其中相关 Beta 条款。
 
-<!-- 维护标记：2026-12-17，更新本地自足流程、证据来源、增量合并与效果边界。 -->
