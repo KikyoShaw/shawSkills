@@ -50,6 +50,7 @@
 | 技能 | 用途 |
 |---|---|
 | [sw-web-design-review](sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
+| [sw-engineering-quality](sw-engineering-quality/SKILL.md) | 为设计、实现、自检、审查和复核提供通用质量规则，检查失败恢复、兼容、性能、内存与验证证据。 |
 | [sw-code-review](sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
 | [sw-security-review](sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
 | [sw-dependency-audit](sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
@@ -104,6 +105,7 @@
 /sw-live-cdp 列出当前可连接的浏览器页面，查看指定页面的 DOM 和截图，先不要操作页面。
 
 # 质量、测试与安全
+/sw-engineering-quality 设计请求去重方案，复用已有入口，兼顾失败恢复、兼容、性能和内存，先不修改。
 /sw-web-design-review 审查这个 Vue 页面是否有无障碍、响应式和交互规范问题。
 /sw-code-review 审查当前改动，找出高置信的正确性问题和回归风险，先不要修改文件。
 /sw-security-review 审查当前改动中的认证、授权和敏感数据泄露风险，只做静态分析。

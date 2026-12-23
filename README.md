@@ -74,6 +74,7 @@
 | 技能 | 用途 |
 |---|---|
 | [sw-web-design-review](development-skills/sw-web-design-review/SKILL.md) | 静态审查 Web UI 的可访问性、响应式和交互规范。 |
+| [sw-engineering-quality](development-skills/sw-engineering-quality/SKILL.md) | 为设计、实现、自检、审查和复核提供通用质量规则，检查失败恢复、兼容、性能、内存与验证证据。 |
 | [sw-code-review](development-skills/sw-code-review/SKILL.md) | 审查代码改动中的正确性、性能、资源和复杂度问题。 |
 | [sw-security-review](development-skills/sw-security-review/SKILL.md) | 静态审查认证、授权、注入、数据泄露和供应链风险。 |
 | [sw-dependency-audit](development-skills/sw-dependency-audit/SKILL.md) | 审查依赖、锁文件、漏洞、许可证和供应链来源。 |
