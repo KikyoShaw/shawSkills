@@ -121,7 +121,7 @@ skill-name-workspace/
 python -m scripts.aggregate_benchmark "评测工作区/iteration-1" --skill-name "example-skill"
 ```
 
-生成 `benchmark.json` 和 `benchmark.md`，汇总通过率、时间与 token 等指标及波动。手工准备数据时严格按 schemas.md 的结构填写。原包动态发现配置，但差值和 Markdown 报告只采用排序后的前两项，因此每组比较使用上面的两个配置目录；需要比较更多版本时分组，不把被省略的配置说成已完整展示。
+生成 `benchmark.json` 和 `benchmark.md`，汇总通过率、时间与 token 等指标及波动。手工准备数据时严格按 schemas.md 的结构填写。评测流程会动态发现配置，但差值和 Markdown 报告只采用排序后的前两项，因此每组比较使用上面的两个配置目录；需要比较更多版本时分组，不把被省略的配置说成已完整展示。
 
 汇总不会自行执行被评技能。数据缺失、样本不足或工具采用了估算回退时，应在报告中说明，不能将汇总值解释为真实账单或稳定收益。
 
