@@ -146,6 +146,7 @@
 |---|---|
 | [sw-hiring](hr-skills/sw-hiring/SKILL.md) | 编写岗位说明、面试题和评分标准，整理面试证据及候选人沟通草稿。 |
 | [sw-onboarding](hr-skills/sw-onboarding/SKILL.md) | 制定入职清单、首周安排和阶段学习计划，明确负责人、依赖与验收方式。 |
+| [sw-offboarding](hr-skills/sw-offboarding/SKILL.md) | 设计离职流程、交接/资产/权限清单和退出记录字段。 |
 
 ### [通用辅助](general-skills/README.md)
 
