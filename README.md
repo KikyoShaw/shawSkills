@@ -130,6 +130,16 @@
 | [sw-statistical-power](product-growth-skills/sw-statistical-power/SKILL.md) | 实验前规划样本量、MDE、统计功效、精度、分配和复杂设计可行性。 |
 | [sw-statistical-analysis](product-growth-skills/sw-statistical-analysis/SKILL.md) | 数据锁定后执行正式、期中或探索性统计分析，报告效应量、区间、诊断和结论边界。 |
 
+### [搜索优化](seo-skills/README.md)
+
+| 技能 | 用途 |
+|---|---|
+| [sw-seo](seo-skills/sw-seo/SKILL.md) | 综合检查网站搜索问题，给出证据、优先级和改进计划。 |
+| [sw-seo-content](seo-skills/sw-seo-content/SKILL.md) | 规划搜索主题，编写或优化文章、落地页、标题摘要和内链。 |
+| [sw-seo-technical](seo-skills/sw-seo-technical/SKILL.md) | 检查抓取、索引、页面渲染、站点地图、多语言和结构化数据。 |
+| [sw-seo-data](seo-skills/sw-seo-data/SKILL.md) | 分析搜索与网站数据，在授权范围内查询可用数据服务。 |
+| [sw-seo-monitoring](seo-skills/sw-seo-monitoring/SKILL.md) | 比较网站变化，排查搜索流量异常，并制定监测与恢复方案。 |
+
 ### [通用辅助](general-skills/README.md)
 
 | 技能 | 用途 |
