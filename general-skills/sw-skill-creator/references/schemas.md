@@ -1,6 +1,6 @@
 # JSON 数据结构
 
-本文定义 sw-skill-creator 使用的 JSON 数据结构。下列 JSON 均为示例，用于说明字段与格式。
+定义技能评测使用的 JSON 数据结构。以下示例用于说明字段与格式。
 
 **导航：** [用例](#evalsjson) · [版本历史](#historyjson) · [评分](#gradingjson) · [执行指标](#metricsjson) · [耗时](#timingjson) · [基准测试](#benchmarkjson) · [盲评比较](#comparisonjson) · [事后分析](#analysisjson)
 
