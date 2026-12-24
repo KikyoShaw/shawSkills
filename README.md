@@ -140,6 +140,13 @@
 | [sw-seo-data](seo-skills/sw-seo-data/SKILL.md) | 分析搜索与网站数据，在授权范围内查询可用数据服务。 |
 | [sw-seo-monitoring](seo-skills/sw-seo-monitoring/SKILL.md) | 比较网站变化，排查搜索流量异常，并制定监测与恢复方案。 |
 
+### [招聘与团队管理](hr-skills/README.md)
+
+| 技能 | 用途 |
+|---|---|
+| [sw-hiring](hr-skills/sw-hiring/SKILL.md) | 编写岗位说明、面试题和评分标准，整理面试证据及候选人沟通草稿。 |
+| [sw-onboarding](hr-skills/sw-onboarding/SKILL.md) | 制定入职清单、首周安排和阶段学习计划，明确负责人、依赖与验收方式。 |
+
 ### [通用辅助](general-skills/README.md)
 
 | 技能 | 用途 |
