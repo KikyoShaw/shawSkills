@@ -6,7 +6,7 @@
 
 | 技能 | 用途 |
 |---|---|
-| [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、整理和改进技能，按需检查效果或打包分享。 |
+| [sw-skill-creator](sw-skill-creator/SKILL.md) | 创建、改进和评估技能，按需进行人工评审、触发检查或打包分享。 |
 | [sw-youtube-downloader](sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
 | [sw-imagegen](sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
 | [sw-file-organizer](sw-file-organizer/SKILL.md) | 分析目录、查找重复文件，并按批准的计划整理文件。 |
