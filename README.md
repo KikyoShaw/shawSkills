@@ -155,6 +155,7 @@
 | [sw-skill-creator](general-skills/sw-skill-creator/SKILL.md) | 创建和改进技能，按需进行人工评审、触发检查或打包分享。 |
 | [sw-session-handoff](general-skills/sw-session-handoff/SKILL.md) | 把当前会话整理成临时 Markdown 交接文档，供下一位 Agent 或下一次会话继续工作。 |
 | [sw-youtube-downloader](general-skills/sw-youtube-downloader/SKILL.md) | 下载单个 YouTube 视频，或提取为 MP3。 |
+| [sw-video-processing](general-skills/sw-video-processing/SKILL.md) | 把视频拆成图片，或把图片按顺序合成视频。 |
 | [sw-imagegen](general-skills/sw-imagegen/SKILL.md) | 生成或编辑位图图像，支持 OpenAI CLI 的单图、编辑和批量任务。 |
 | [sw-file-organizer](general-skills/sw-file-organizer/SKILL.md) | 分析目录、查找重复文件，并按批准的计划整理文件。 |
 | [sw-discernment-nudge](general-skills/sw-discernment-nudge/SKILL.md) | 补充值得确认的问题，帮助检查建议是否可靠。 |
